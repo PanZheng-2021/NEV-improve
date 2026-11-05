@@ -1,0 +1,1628 @@
+﻿model_column,field_id,field_name,value_code,meaning,version_count,recommendation_eligible_by_support
+v001,f0e2c15d4e8b5aa144700634009e318296144135434e821ca7994dde4527adca,主动刹车,C001,不配备,2311,True
+v001,f0e2c15d4e8b5aa144700634009e318296144135434e821ca7994dde4527adca,主动刹车,C002,标配,2309,True
+v001,f0e2c15d4e8b5aa144700634009e318296144135434e821ca7994dde4527adca,主动刹车,C003,选装,131,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C001,"O[DOW开门预警,倒车车侧预警,前方交通穿行制动,前方交通穿行预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C002,"O[DOW开门预警,倒车车侧预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",31,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C003,"O[DOW开门预警,倒车车侧预警,前方碰撞预警,车道偏离预警]",5,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C004,"O[DOW开门预警,倒车车侧预警]",2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C005,"O[DOW开门预警,前方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C006,O[DOW开门预警],1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C007,"O[倒车车侧预警,前方碰撞预警,车道偏离预警]",11,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C008,"O[倒车车侧预警,车道偏离预警]",2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C009,"O[前方碰撞预警,车道偏离预警]",58,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C010,O[前方碰撞预警],2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C011,O[车道偏离预警],27,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C012,"S[DOW开门预警,倒车车侧预警,前方交通穿行制动,前方交通穿行预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",505,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C013,"S[DOW开门预警,倒车车侧预警,前方交通穿行制动,前方交通穿行预警,前方碰撞预警,车道偏离预警]",43,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C014,"S[DOW开门预警,倒车车侧预警,前方交通穿行制动,前方碰撞预警,后方碰撞预警,车道偏离预警];O[前方交通穿行预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C015,"S[DOW开门预警,倒车车侧预警,前方交通穿行预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",86,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C016,"S[DOW开门预警,倒车车侧预警,前方交通穿行预警,前方碰撞预警,后方碰撞预警,车道偏离预警];O[前方交通穿行制动]",5,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C017,"S[DOW开门预警,倒车车侧预警,前方交通穿行预警,前方碰撞预警,车道偏离预警]",9,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C018,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",585,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C019,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,后方碰撞预警,车道偏离预警];O[前方交通穿行制动,前方交通穿行预警]",35,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C020,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,后方碰撞预警,车道偏离预警];O[前方交通穿行预警]",2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C021,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,后方碰撞预警]",3,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C022,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,车道偏离预警]",171,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C023,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,车道偏离预警];O[前方交通穿行制动,前方交通穿行预警]",18,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C024,"S[DOW开门预警,倒车车侧预警,前方碰撞预警,车道偏离预警];O[后方碰撞预警]",4,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C025,"S[DOW开门预警,倒车车侧预警,后方碰撞预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C026,"S[DOW开门预警,倒车车侧预警,后方碰撞预警];O[前方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C027,"S[DOW开门预警,倒车车侧预警]",14,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C028,"S[DOW开门预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C029,"S[DOW开门预警,前方碰撞预警,车道偏离预警]",6,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C030,"S[DOW开门预警,前方碰撞预警,车道偏离预警];O[倒车车侧预警]",17,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C031,"S[DOW开门预警,前方碰撞预警]",3,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C032,"S[DOW开门预警];O[前方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C033,"S[倒车车侧预警,前方交通穿行制动,前方交通穿行预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",3,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C034,"S[倒车车侧预警,前方交通穿行制动,前方交通穿行预警,前方碰撞预警,车道偏离预警]",4,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C035,"S[倒车车侧预警,前方交通穿行预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",5,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C036,"S[倒车车侧预警,前方碰撞预警,后方碰撞预警,车道偏离预警]",54,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C037,"S[倒车车侧预警,前方碰撞预警,车道偏离预警]",97,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C038,"S[倒车车侧预警,前方碰撞预警,车道偏离预警];O[DOW开门预警,后方碰撞预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C039,"S[倒车车侧预警,车道偏离预警]",14,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C040,S[倒车车侧预警],7,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C041,"S[倒车车侧预警];O[前方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C042,"S[前方交通穿行制动,前方交通穿行预警,前方碰撞预警,车道偏离预警];O[DOW开门预警,倒车车侧预警,后方碰撞预警]",3,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C043,"S[前方交通穿行预警,前方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C044,"S[前方碰撞预警,后方碰撞预警,车道偏离预警]",5,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C045,"S[前方碰撞预警,车道偏离预警]",419,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C046,"S[前方碰撞预警,车道偏离预警];O[DOW开门预警,倒车车侧预警,前方交通穿行制动,前方交通穿行预警,后方碰撞预警]",2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C047,"S[前方碰撞预警,车道偏离预警];O[DOW开门预警,倒车车侧预警,后方碰撞预警]",32,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C048,"S[前方碰撞预警,车道偏离预警];O[DOW开门预警,倒车车侧预警]",13,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C049,"S[前方碰撞预警,车道偏离预警];O[倒车车侧预警,前方交通穿行制动,前方交通穿行预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C050,"S[前方碰撞预警,车道偏离预警];O[倒车车侧预警,后方碰撞预警]",3,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C051,"S[前方碰撞预警,车道偏离预警];O[倒车车侧预警]",13,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C052,"S[前方碰撞预警,车道偏离预警];O[前方交通穿行制动,前方交通穿行预警]",3,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C053,S[前方碰撞预警],32,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C054,"S[前方碰撞预警];O[DOW开门预警,倒车车侧预警,前方交通穿行制动,前方交通穿行预警,后方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C055,"S[前方碰撞预警];O[DOW开门预警,倒车车侧预警,后方碰撞预警,车道偏离预警]",2,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C056,"S[前方碰撞预警];O[DOW开门预警,倒车车侧预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C057,"S[前方碰撞预警];O[倒车车侧预警,后方碰撞预警,车道偏离预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C058,S[前方碰撞预警];O[车道偏离预警],6,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C059,S[车道偏离预警],84,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C060,"S[车道偏离预警];O[DOW开门预警,前方碰撞预警]",1,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C061,S[车道偏离预警];O[倒车车侧预警],7,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C062,S[车道偏离预警];O[前方碰撞预警],7,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C063,不配备,1826,True
+v003,59afb0e9d9029c00f2f11fc31493dd5ef3cc58ab037cce9cb2a8df192104edc5,并线辅助,C001,不配备,2640,True
+v003,59afb0e9d9029c00f2f11fc31493dd5ef3cc58ab037cce9cb2a8df192104edc5,并线辅助,C002,标配,1925,True
+v003,59afb0e9d9029c00f2f11fc31493dd5ef3cc58ab037cce9cb2a8df192104edc5,并线辅助,C003,选装,203,True
+v004,4cddf1f5cd88039b0541b003d5d3532b6fc4ec2cb97a51d0cf2660810ba6d34b,疲劳驾驶提示,C001,不配备,3043,True
+v004,4cddf1f5cd88039b0541b003d5d3532b6fc4ec2cb97a51d0cf2660810ba6d34b,疲劳驾驶提示,C002,标配,1647,True
+v004,4cddf1f5cd88039b0541b003d5d3532b6fc4ec2cb97a51d0cf2660810ba6d34b,疲劳驾驶提示,C003,选装,67,True
+v005,63f2a42356aa4499e7fbeaf896f9f567b2132dcc2ff1ec25de8e4f006d3119c7,车道保持辅助系统,C001,不配备,2463,True
+v005,63f2a42356aa4499e7fbeaf896f9f567b2132dcc2ff1ec25de8e4f006d3119c7,车道保持辅助系统,C002,标配,2155,True
+v005,63f2a42356aa4499e7fbeaf896f9f567b2132dcc2ff1ec25de8e4f006d3119c7,车道保持辅助系统,C003,选装,147,True
+v006,b4c4aebaf7052a31a716cc1171158ef4937eb92e64805894c5d3b311e9a68c57,车道居中保持,C001,不配备,2390,True
+v006,b4c4aebaf7052a31a716cc1171158ef4937eb92e64805894c5d3b311e9a68c57,车道居中保持,C002,标配,1864,True
+v006,b4c4aebaf7052a31a716cc1171158ef4937eb92e64805894c5d3b311e9a68c57,车道居中保持,C003,选装,147,True
+v007,217e93958fcef6873f3138a7ab4f7c31bca738e92c24630d09d08a1fbf12386d,道路交通标识识别,C001,不配备,2548,True
+v007,217e93958fcef6873f3138a7ab4f7c31bca738e92c24630d09d08a1fbf12386d,道路交通标识识别,C002,标配,1948,True
+v007,217e93958fcef6873f3138a7ab4f7c31bca738e92c24630d09d08a1fbf12386d,道路交通标识识别,C003,选装,214,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C001,O[多功能控制],26,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C002,"S[加热,多功能控制,换挡,记忆]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C003,"S[加热,多功能控制,换挡]",1,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C004,"S[加热,多功能控制,方向盘换挡拨片,记忆]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C005,"S[加热,多功能控制,记忆]",428,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C006,"S[加热,多功能控制]",591,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C007,"S[加热,多功能控制];O[记忆]",18,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C008,"S[多功能控制,换挡,记忆]",1,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C009,"S[多功能控制,换挡]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C010,"S[多功能控制,换挡];O[加热,记忆]",3,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C011,"S[多功能控制,换挡];O[加热]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C012,"S[多功能控制,方向盘换挡拨片,记忆]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C013,"S[多功能控制,方向盘换挡拨片,记忆];O[(6100元)]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C014,"S[多功能控制,方向盘换挡拨片,记忆];O[加热]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C015,"S[多功能控制,记忆]",43,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C016,"S[多功能控制,记忆];O[(2400元)]",4,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C017,"S[多功能控制,记忆];O[加热]",93,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C018,"S[多功能控制,记忆];O[换挡]",1,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C019,S[多功能控制],2662,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C020,"S[多功能控制];O[加热,换挡]",2,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C021,"S[多功能控制];O[加热,记忆]",8,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C022,S[多功能控制];O[加热],128,True
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C023,S[多功能控制];O[记忆],5,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C024,U[多功能控制],4,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C025,不配备,480,True
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C001,O[真皮],1,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C002,S[塑料],1095,True
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C003,S[塑料];O[皮质],12,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C004,S[塑料];O[真皮],8,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C005,"S[皮质,真皮]",1,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C006,S[皮质],1549,True
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C007,S[皮质];O[真皮],65,True
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C008,S[真皮],1216,True
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C009,"S[真皮];O[Alcantara/翻毛皮,碳纤维/翻毛皮]",4,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C010,S[真皮];O[皮质],15,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C011,"S[真皮];O[碳纤维/皮,翻毛皮]",13,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C012,S[真皮];O[碳纤维/皮],4,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C013,S[真皮];O[翻毛皮],11,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C014,S[碳纤维/皮],2,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C015,S[碳纤维/皮];O[翻毛皮],2,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C016,S[翻毛皮],22,True
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C017,S[翻毛皮];O[真皮],2,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C018,U[塑料],158,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C019,U[皮质],238,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C020,U[真皮],289,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C021,不配备,52,True
+v010,d9e0eb18fa63ae79a9973c4765b9aa33080912808cd555e031cc9fb035c5b185,方向盘电动调节,C001,不配备,4100,True
+v010,d9e0eb18fa63ae79a9973c4765b9aa33080912808cd555e031cc9fb035c5b185,方向盘电动调节,C002,标配,644,True
+v010,d9e0eb18fa63ae79a9973c4765b9aa33080912808cd555e031cc9fb035c5b185,方向盘电动调节,C003,选装,24,True
+v011,5a04440c2384116e00263f2aab2b1af9544dacc6468f32d364eab50caf03cad1,方向盘调节,C001,S[上下+前后],2325,True
+v011,5a04440c2384116e00263f2aab2b1af9544dacc6468f32d364eab50caf03cad1,方向盘调节,C002,S[上下],1173,True
+v011,5a04440c2384116e00263f2aab2b1af9544dacc6468f32d364eab50caf03cad1,方向盘调节,C003,U[上下+前后],426,False
+v011,5a04440c2384116e00263f2aab2b1af9544dacc6468f32d364eab50caf03cad1,方向盘调节,C004,U[上下],203,False
+v011,5a04440c2384116e00263f2aab2b1af9544dacc6468f32d364eab50caf03cad1,方向盘调节,C005,不配备,541,True
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C001,"O[(0,7]]",6,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C002,"S[(0,7]]",881,True
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C003,"S[(0,7]];O[(10,12.3]]",10,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C004,"S[(10,12.3]]",1441,True
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C005,"S[(10,12.3]];O[(0,7]]",2,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C006,"S[(12.3,15]]",95,True
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C007,"S[(15,+∞)]",45,True
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C008,"S[(7,10]]",532,True
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C009,"S[(7,10]];O[(10,12.3]]",1,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C010,"U[(0,7]]",87,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C011,"U[(10,12.3]]",328,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C012,"U[(12.3,15]]",18,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C013,"U[(15,+∞)]",12,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C014,"U[(7,10]]",79,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C015,不配备,1006,True
+v013,cdfa0c77c64e53358d035c6fef38f22a39a1f0fad13e9ec8f010c3092b144672,主动闭合式进气格栅,C001,不配备,3222,True
+v013,cdfa0c77c64e53358d035c6fef38f22a39a1f0fad13e9ec8f010c3092b144672,主动闭合式进气格栅,C002,标配,1509,True
+v013,cdfa0c77c64e53358d035c6fef38f22a39a1f0fad13e9ec8f010c3092b144672,主动闭合式进气格栅,C003,选装,7,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C001,O[不可开启全景天窗],2,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C002,O[全景天幕],47,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C003,O[分段式不可开启天窗],8,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C004,"O[分段式可开启天窗,单天窗]",6,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C005,"O[单天窗,可开启全景天窗]",3,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C006,O[单天窗],28,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C007,O[可开启全景天窗],23,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C008,S[不可开启全景天窗];O[可开启全景天窗],8,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C009,S[全景天幕],1111,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C010,S[全景天幕];O[分段式不可开启天窗],12,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C011,S[全景天幕];O[可开启全景天窗],82,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C012,S[全景天窗],10,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C013,S[分段式不可开启天窗],252,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C014,S[分段式可开启天窗],72,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C015,S[单天窗],234,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C016,S[单天窗];O[全景天幕],7,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C017,S[单天窗];O[分段式可开启天窗],6,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C018,S[单天窗];O[可开启全景天窗],5,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C019,S[可开启全景天窗],560,True
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C020,S[可开启全景天窗];O[全景天幕],8,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C021,S[可开启全景天窗];O[单天窗],6,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C022,U[不可开启全景天窗],146,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C023,U[不可开启双天窗],1,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C024,U[全景天幕],2,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C025,U[分段式不可开启天窗],2,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C026,U[单天窗],4,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C027,U[可开启全景天窗],130,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C028,U[电动天窗],5,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C029,不配备,1883,True
+v015,e0eaeaa54100e568032f6406ced8d2ce32dfa58af8782459f0e4af10325daced,无框设计车门,C001,不配备,3814,True
+v015,e0eaeaa54100e568032f6406ced8d2ce32dfa58af8782459f0e4af10325daced,无框设计车门,C002,标配,911,True
+v015,e0eaeaa54100e568032f6406ced8d2ce32dfa58af8782459f0e4af10325daced,无框设计车门,C003,选装,1,False
+v016,fa3eadbb36eb5af81073ee8adc1dbdc73f88c99e21e6e2c0945326451485f4ac,智能调光天幕,C001,不配备,4226,True
+v016,fa3eadbb36eb5af81073ee8adc1dbdc73f88c99e21e6e2c0945326451485f4ac,智能调光天幕,C002,标配,50,True
+v016,fa3eadbb36eb5af81073ee8adc1dbdc73f88c99e21e6e2c0945326451485f4ac,智能调光天幕,C003,选装,80,True
+v017,47756df9724a02088cb4433eee66b83648017ca774079cc1329ef6cbe58db849,电动扰流板,C001,不配备,4517,True
+v017,47756df9724a02088cb4433eee66b83648017ca774079cc1329ef6cbe58db849,电动扰流板,C002,标配,160,True
+v017,47756df9724a02088cb4433eee66b83648017ca774079cc1329ef6cbe58db849,电动扰流板,C003,选装,57,True
+v018,15f9397d60c8dfdad5bb77abed757a2aa929cfa821b13bcefd62bfaa29b3419a,车顶行李架,C001,不配备,3332,True
+v018,15f9397d60c8dfdad5bb77abed757a2aa929cfa821b13bcefd62bfaa29b3419a,车顶行李架,C002,标配,1321,True
+v018,15f9397d60c8dfdad5bb77abed757a2aa929cfa821b13bcefd62bfaa29b3419a,车顶行李架,C003,选装,64,True
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C001,"S[前后移动,靠背角度,高低调节]",3723,True
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C002,"S[前后移动,靠背角度]",839,True
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C003,"S[前后移动,靠背角度];O[高低调节]",12,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C004,S[前后移动],2,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C005,S[靠背角度],3,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C006,"U[前后移动,靠背角度,高低调节]",92,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C007,"U[前后移动,靠背角度]",20,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C008,U[前后移动],2,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C009,不配备,2,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C001,"O[前排,后排]",1,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C002,O[前排],15,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C003,"S[前排,后排]",2605,True
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C004,S[前排],1202,True
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C005,S[前排];O[后排],16,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C006,S[后排],52,True
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C007,不配备,645,True
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C001,"S[前后移动,靠背角度,高低调节]",1303,True
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C002,"S[前后移动,靠背角度]",3236,True
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C003,"S[前后移动,靠背角度];O[高低调节]",4,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C004,"S[前后移动,高低调节]",2,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C005,S[前后移动],2,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C006,S[靠背角度],12,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C007,"U[前后移动,靠背角度,高低调节]",33,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C008,"U[前后移动,靠背角度]",76,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C009,U[前后移动],2,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C010,U[靠背角度],4,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C011,不配备,3,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C001,"O[分割比例放倒,整排放倒]",2,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C002,S[分割比例放倒],2947,True
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C003,S[整排放倒],647,True
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C004,S[整排放倒];O[分割比例放倒],7,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C005,U[分割比例放倒],512,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C006,U[整排放倒],129,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C007,不配备,507,True
+v023,a88a4b377a2b85b0defaa41d79cb901957c9b08020ea8bcc74ee1e8b24f01bc6,后排杯架,C001,不配备,2047,True
+v023,a88a4b377a2b85b0defaa41d79cb901957c9b08020ea8bcc74ee1e8b24f01bc6,后排杯架,C002,标配,2681,True
+v023,a88a4b377a2b85b0defaa41d79cb901957c9b08020ea8bcc74ee1e8b24f01bc6,后排杯架,C003,选装,18,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C001,O[仿皮],2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C002,O[真皮],1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C003,S[仿皮],2159,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C004,"S[仿皮];O[皮/翻毛皮,真皮]",3,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C005,S[仿皮];O[皮/翻毛皮],22,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C006,"S[仿皮];O[皮织混搭,真皮]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C007,S[仿皮];O[皮织混搭],11,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C008,S[仿皮];O[真皮 (5000元)],2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C009,S[仿皮];O[真皮+仿皮],13,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C010,"S[仿皮];O[真皮,真皮+仿皮,织物]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C011,"S[仿皮];O[真皮,真皮+仿皮]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C012,"S[仿皮];O[真皮,织物/翻毛皮]",2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C013,"S[仿皮];O[真皮,织物]",6,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C014,S[仿皮];O[真皮],176,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C015,S[仿皮];O[织物],15,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C016,S[皮/翻毛皮],109,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C017,S[皮/翻毛皮];O[仿皮],3,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C018,S[皮/翻毛皮];O[真皮],8,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C019,S[皮/翻毛皮];O[织物],9,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C020,S[皮/翻毛皮混搭];O[真皮 (5000元)],1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C021,S[皮织混搭],186,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C022,S[皮织混搭];O[仿皮],7,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C023,S[皮织混搭];O[真皮],4,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C024,S[皮织混搭];O[织物],7,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C025,S[真皮+仿皮],69,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C026,S[真皮+仿皮];O[皮/翻毛皮],7,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C027,"S[真皮+仿皮];O[皮织混搭,真皮]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C028,"S[真皮+仿皮];O[皮织混搭,织物/翻毛皮]",2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C029,"S[真皮+仿皮];O[真皮,织物/翻毛皮]",2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C030,S[真皮+仿皮];O[真皮],6,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C031,S[真皮],515,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C032,"S[真皮];O[仿皮,皮织混搭]",4,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C033,"S[真皮];O[仿皮,真皮+仿皮,织物]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C034,S[真皮];O[仿皮],9,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C035,S[真皮];O[皮/翻毛皮],1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C036,"S[真皮];O[皮织混搭,织物/翻毛皮]",2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C037,S[真皮];O[皮织混搭],4,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C038,S[真皮];O[真皮+仿皮],3,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C039,S[真皮];O[织物/翻毛皮],2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C040,S[真皮];O[织物],3,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C041,S[真皮];O[翻毛皮],3,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C042,S[织物],509,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C043,"S[织物];O[仿皮,皮织混搭]",3,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C044,"S[织物];O[仿皮,真皮,真皮+仿皮]",2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C045,"S[织物];O[仿皮,真皮]",6,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C046,S[织物];O[仿皮],122,True
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C047,"S[织物];O[皮织混搭,真皮]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C048,S[织物];O[皮织混搭],16,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C049,S[织物];O[真皮],5,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C050,S[翻毛皮],11,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C051,"S[翻毛皮];O[皮织混搭,织物/翻毛皮]",1,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C052,U[仿皮],412,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C053,U[皮/织物混搭],10,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C054,U[皮/翻毛皮混搭],15,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C055,U[皮织混搭],2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C056,U[真皮+仿皮],2,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C057,U[真皮],96,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C058,U[织物],89,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C059,不配备,2,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C001,"O[主驾驶位,副驾驶位,第二排]",2,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C002,"O[主驾驶位,副驾驶位]",23,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C003,"O[主驾驶位,第二排]",1,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C004,O[主驾驶位],36,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C005,"S[主驾驶位,副驾驶位,第三排,第二排]",60,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C006,"S[主驾驶位,副驾驶位,第二排]",341,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C007,"S[主驾驶位,副驾驶位]",1764,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C008,"S[主驾驶位,副驾驶位];O[第二排]",43,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C009,"S[主驾驶位,第二排]",10,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C010,S[主驾驶位],473,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C011,S[主驾驶位];O[副驾驶位],53,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C012,S[主驾驶位];O[第二排],5,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C013,"S[副驾驶位,第二排]",2,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C014,S[副驾驶位],48,True
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C015,S[第二排],5,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C016,不配备,1521,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C001,O[(3300元)],1,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C002,O[加热 (3300元)],3,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C003,O[加热 (5000元)],2,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C004,"O[加热,按摩,通风]",21,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C005,"O[加热,按摩]",6,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C006,"O[加热,通风]",17,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C007,O[加热],164,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C008,"S[加热,按摩,记忆,通风]",96,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C009,"S[加热,按摩,通风]",127,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C010,"S[加热,按摩,通风];O[记忆]",4,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C011,"S[加热,按摩]",7,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C012,"S[加热,按摩];O[通风]",2,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C013,"S[加热,记忆,通风]",6,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C014,"S[加热,记忆,通风];O[按摩]",8,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C015,"S[加热,通风]",52,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C016,"S[加热,通风];O[按摩]",9,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C017,S[加热],310,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C018,"S[加热];O[按摩,记忆,通风]",6,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C019,"S[加热];O[按摩,通风]",24,True
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C020,S[加热];O[按摩],3,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C021,S[记忆],5,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C022,U[加热],26,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C023,U[加热通风],2,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C024,U[加热通风按摩],7,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C025,不配备,3234,True
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C001,"O[腰部,腿托]",10,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C002,O[腰部],7,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C003,O[腿托],9,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C004,"S[肩部,腰部,腿托]",4,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C005,"S[腰部,腿托]",107,True
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C006,S[腰部],21,True
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C007,S[腰部];O[腿托],3,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C008,S[腿托],5,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C009,U[腿托],10,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C010,不配备,4326,True
+v028,eacc6cc4fc98f0240daa850224a9d8ab14a4f536204b53336eced8ec67a6f322,老板键,C001,不配备,4142,True
+v028,eacc6cc4fc98f0240daa850224a9d8ab14a4f536204b53336eced8ec67a6f322,老板键,C002,标配,581,True
+v028,eacc6cc4fc98f0240daa850224a9d8ab14a4f536204b53336eced8ec67a6f322,老板键,C003,选装,32,True
+v029,109609612ecb7e6d3e3d9aefffb22d4ea0a11c1c75d170562662dde8e19ccdf0,运动风格座椅,C001,不配备,4045,True
+v029,109609612ecb7e6d3e3d9aefffb22d4ea0a11c1c75d170562662dde8e19ccdf0,运动风格座椅,C002,标配,667,True
+v029,109609612ecb7e6d3e3d9aefffb22d4ea0a11c1c75d170562662dde8e19ccdf0,运动风格座椅,C003,选装,21,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C001,"S[前排1个,后排1个]",210,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C002,"S[前排1个,后排2个]",89,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C003,"S[前排1个,后排3个]",21,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C004,S[前排1个],592,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C005,"S[前排2个,后排1个]",620,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C006,"S[前排2个,后排2个]",1289,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C007,"S[前排2个,后排3个]",28,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C008,"S[前排2个,后排4个]",102,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C009,"S[前排2个,后排5个]",1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C010,"S[前排2个,后排6个]",25,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C011,"S[前排2个,后排7个]",8,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C012,S[前排2个],457,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C013,S[前排2个];O[后排2个],7,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C014,S[前排2个];O[后排6个],3,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C015,"S[前排3个,后排1个]",99,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C016,"S[前排3个,后排2个]",118,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C017,"S[前排3个,后排3个]",7,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C018,"S[前排3个,后排4个]",17,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C019,"S[前排3个,后排6个]",8,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C020,"S[前排3个,后排9个]",1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C021,S[前排3个],32,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C022,"S[前排4个,后排1个]",1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C023,"S[前排4个,后排2个]",51,True
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C024,"S[前排4个,后排3个]",12,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C025,"S[前排4个,后排4个]",7,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C026,"S[前排4个,后排6个]",10,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C027,S[前排4个],4,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C028,"S[前排5个,后排3个]",14,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C029,S[前排5个],7,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C030,"S[前排6个,后排2个]",4,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C031,S[后排1个],18,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C032,U[前1/后-],2,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C033,U[前3/后2],2,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C034,U[前4/后2],1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C035,U[前4/后4],1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C036,"U[前排1个,后排1个]",29,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C037,"U[前排1个,后排2个]",6,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C038,"U[前排1个,后排3个]",1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C039,U[前排1个],2,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C040,"U[前排2个,后排1个]",68,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C041,"U[前排2个,后排2个]",185,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C042,"U[前排2个,后排3个]",7,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C043,"U[前排2个,后排4个]",20,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C044,"U[前排2个,后排6个]",6,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C045,U[前排2个],1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C046,"U[前排3个,后排1个]",19,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C047,"U[前排3个,后排2个]",43,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C048,"U[前排3个,后排3个]",7,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C049,"U[前排3个,后排4个]",5,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C050,"U[前排3个,后排5个]",2,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C051,"U[前排4个,后排2个]",5,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C052,"U[前排4个,后排3个]",1,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C053,"U[前排4个,后排4个]",9,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C054,"U[前排6个,后排2个]",13,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C055,不配备,219,True
+v031,74e55386566a2f81cd6f5434f813f2740ad6d47cd54698d7a401a6652a10fb94,后排液晶屏,C001,不配备,4366,True
+v031,74e55386566a2f81cd6f5434f813f2740ad6d47cd54698d7a401a6652a10fb94,后排液晶屏,C002,标配,215,True
+v031,74e55386566a2f81cd6f5434f813f2740ad6d47cd54698d7a401a6652a10fb94,后排液晶屏,C003,选装,69,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C001,O[13–16],3,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C002,O[17–20],1,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C003,O[1–4],7,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C004,O[21及以上],5,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C005,O[5–8],2,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C006,O[9–12],16,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C007,S[13–16],233,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C008,S[13–16];O[17–20],5,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C009,S[13–16];O[21及以上],38,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C010,S[17–20],167,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C011,S[17–20];O[21及以上],13,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C012,S[1–4],1329,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C013,S[1–4];O[5–8],6,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C014,S[1–4];O[9–12],4,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C015,S[21及以上],279,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C016,S[5–8],1168,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C017,S[5–8];O[13–16],36,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C018,"S[5–8];O[17–20,9–12]",4,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C019,S[5–8];O[17–20],40,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C020,S[5–8];O[21及以上],7,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C021,S[5–8];O[9–12],99,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C022,S[9–12],353,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C023,"S[9–12];O[13–16,17–20]",1,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C024,"S[9–12];O[13–16,21及以上]",8,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C025,S[9–12];O[13–16],35,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C026,S[9–12];O[17–20],11,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C027,S[9–12];O[21及以上],18,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C028,U[13–16],29,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C029,U[17–20],20,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C030,U[1–4],256,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C031,U[21及以上],50,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C032,U[5–8],186,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C033,U[9–12],96,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C034,不配备,53,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C001,O[B&O],9,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C002,"O[BOSE,柏林之声]",8,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C003,O[BOSE],6,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C004,O[Bang & Olufsen (8000元)],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C005,O[Beats],4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C006,O[Infinity],3,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C007,O[Infinity燕飞利仕],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C008,O[JBL],4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C009,O[SONOS],11,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C010,O[丹拿],41,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C011,"O[哈曼卡顿,宝华韦健]",4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C012,O[哈曼卡顿],82,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C013,O[哈曼卡顿|4000元],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C014,O[柏林之声],13,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C015,O[森海塞尔],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C016,O[索尼],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C017,O[英国之宝],5,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C018,O[雅马哈],7,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C019,O[马克莱文森],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C020,S[AKG(爱科技)],5,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C021,S[B&O],23,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C022,S[BOSE],46,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C023,S[BOSE];O[柏林之声],11,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C024,S[Beats],8,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C025,S[HUAWEI SOUND],43,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C026,S[Infinity],20,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C027,S[JBL],19,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C028,S[Jamo(丹麦尊宝)],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C029,S[KEF],23,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C030,S[SONOS],5,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C031,S[丹拿],91,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C032,S[哈曼卡顿],67,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C033,S[哈曼卡顿];O[宝华韦健],8,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C034,S[宝华韦健],15,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C035,S[帝瓦雷],18,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C036,S[柏林之声],12,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C037,S[森海塞尔],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C038,S[索尼],9,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C039,S[英国之宝],38,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C040,S[阿尔派],4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C041,S[雅马哈],43,True
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C042,U[(选装:ROBOSOUND)],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C043,U[AKG],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C044,U[ALPINE阿尔派],4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C045,U[BOSE],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C046,U[Bang & Olufsen],4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C047,U[Beats],3,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C048,U[Burmester柏林之声],12,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C049,U[DEVIALET帝瓦雷],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C050,U[Dynaudio丹拿],16,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C051,U[HUAWEI SOUND],8,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C052,U[Harman/Kardon哈曼卡顿],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C053,U[Infinity燕飞利仕],26,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C054,U[JBL],2,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C055,U[KEF],3,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C056,U[Meridian英国之宝],4,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C057,U[YAMAHA雅马哈],3,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C058,U[哈曼卡顿],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C059,U[索尼],1,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C060,不配备,3691,True
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C001,O[4G],31,True
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C002,O[5G],1,False
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C003,S[4G],1698,True
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C004,S[4G];O[5G],82,True
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C005,S[5G],720,True
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C006,U[4G5G],6,False
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C007,U[4G],350,False
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C008,U[5G],90,False
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C009,不配备,1569,True
+v035,f53ec04f08808b1741547f6c39b9394f4bde6914d080476432ef425e8754618d,OTA升级,C001,不配备,1479,True
+v035,f53ec04f08808b1741547f6c39b9394f4bde6914d080476432ef425e8754618d,OTA升级,C002,提供（供给状态未注明）,45,False
+v035,f53ec04f08808b1741547f6c39b9394f4bde6914d080476432ef425e8754618d,OTA升级,C003,标配,3149,True
+v035,f53ec04f08808b1741547f6c39b9394f4bde6914d080476432ef425e8754618d,OTA升级,C004,选装,11,False
+v036,8511e593138fdd5cb56bcd3eaf1e9f8eebdb42926fe6dc688be97dddf9e6084b,Wi-Fi热点,C001,不配备,1707,True
+v036,8511e593138fdd5cb56bcd3eaf1e9f8eebdb42926fe6dc688be97dddf9e6084b,Wi-Fi热点,C002,标配,2705,True
+v036,8511e593138fdd5cb56bcd3eaf1e9f8eebdb42926fe6dc688be97dddf9e6084b,Wi-Fi热点,C003,选装,20,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C001,"O[(0,10]]",68,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C002,"O[(10,12.3]]",17,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C003,"O[(12.3,15]]",1,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C004,"S[(0,10]]",690,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C005,"S[(0,10]];O[(10,12.3]]",18,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C006,"S[(0,10]];O[(12.3,15]]",3,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C007,"S[(10,12.3]]",961,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C008,"S[(10,12.3]];O[(12.3,15]]",13,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C009,"S[(12.3,15]]",791,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C010,"S[(12.3,15]];O[(10,12.3]]",2,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C011,"S[(12.3,15]];O[(15,17]]",9,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C012,"S[(15,17]]",863,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C013,"S[(17,+∞)]",185,True
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C014,"U[(0,10]]",120,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C015,"U[(10,12.3]]",174,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C016,"U[(12.3,15]]",114,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C017,"U[(15,17]]",115,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C018,"U[(17,+∞)]",86,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C019,不配备,439,True
+v038,43e0c150ecd9a435aa04d0f0fb8f8c4b5d5ab1c2a5a4d646a70b442f37e005c6,卫星导航系统,C001,不配备,952,True
+v038,43e0c150ecd9a435aa04d0f0fb8f8c4b5d5ab1c2a5a4d646a70b442f37e005c6,卫星导航系统,C002,标配,3698,True
+v038,43e0c150ecd9a435aa04d0f0fb8f8c4b5d5ab1c2a5a4d646a70b442f37e005c6,卫星导航系统,C003,选装,88,True
+v039,ea71c56222fe7a8ef78b2516e57d95d06b39d68dcfbe7e04c15d44da16b06a33,手势控制功能,C001,不配备,4453,True
+v039,ea71c56222fe7a8ef78b2516e57d95d06b39d68dcfbe7e04c15d44da16b06a33,手势控制功能,C002,标配,253,True
+v039,ea71c56222fe7a8ef78b2516e57d95d06b39d68dcfbe7e04c15d44da16b06a33,手势控制功能,C003,选装,30,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C001,O[CarLife],1,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C002,O[CarPlay],1,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C003,O[原厂互联/映射],3,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C004,O[原厂原机],49,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C005,"S[Android Auto,CarLife,CarPlay]",6,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C006,"S[Android Auto,CarPlay]",11,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C007,"S[Android Auto,原厂原机]",4,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C008,S[Android Auto],43,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C009,"S[CarLife,CarPlay,Carlink,HUAWEI HiCar]",21,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C010,"S[CarLife,CarPlay,HUAWEI HiCar]",56,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C011,"S[CarLife,CarPlay,原厂互联/映射]",2,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C012,"S[CarLife,CarPlay,原厂原机]",33,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C013,"S[CarLife,CarPlay]",234,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C014,"S[CarLife,HUAWEI HiCar]",16,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C015,"S[CarLife,原厂原机]",10,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C016,S[CarLife],270,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C017,"S[CarPlay,Carlink,Flyme Link,HUAWEI HiCar]",16,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C018,"S[CarPlay,Carlink,Flyme Link]",6,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C019,"S[CarPlay,Carlink,HUAWEI HiCar,原厂原机,荣耀车联]",3,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C020,"S[CarPlay,Carlink,HUAWEI HiCar,原厂原机]",40,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C021,"S[CarPlay,Carlink,HUAWEI HiCar,荣耀车联]",3,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C022,"S[CarPlay,Carlink,HUAWEI HiCar]",109,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C023,"S[CarPlay,Carlink,原厂原机]",12,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C024,"S[CarPlay,Carlink]",4,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C025,"S[CarPlay,HUAWEI HiCar,原厂原机]",62,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C026,"S[CarPlay,HUAWEI HiCar]",49,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C027,"S[CarPlay,原厂互联/映射]",4,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C028,"S[CarPlay,原厂原机]",24,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C029,"S[CarPlay,支持HUAWEI HiCar]",8,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C030,S[CarPlay],210,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C031,S[CarPlay];O[原厂原机],1,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C032,"S[Carlink,Flyme Link,HUAWEI HiCar]",20,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C033,"S[Carlink,Flyme Link]",1,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C034,"S[Carlink,HUAWEI HiCar,原厂原机]",31,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C035,"S[Carlink,HUAWEI HiCar,荣耀车联]",90,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C036,"S[Carlink,HUAWEI HiCar]",108,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C037,"S[Carlink,原厂原机]",3,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C038,S[Carlink],11,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C039,S[Flyme Link],14,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C040,"S[HUAWEI HiCar,原厂原机]",83,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C041,S[HUAWEI HiCar],96,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C042,S[原厂原机],727,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C043,"S[支持Carlink,支持HUAWEI HiCar,荣耀车联]",1,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C044,S[斑马],32,True
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C045,U[CarLife],22,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C046,U[CarPlay],41,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C047,U[原厂互联/映射],79,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C048,不配备,1899,True
+v041,8801a64acae80d4a27dd5f0420578615bc5ccece9060b28aed980b8420d5bc9b,蓝牙/车载电话,C001,不配备,361,True
+v041,8801a64acae80d4a27dd5f0420578615bc5ccece9060b28aed980b8420d5bc9b,蓝牙/车载电话,C002,标配,4312,True
+v041,8801a64acae80d4a27dd5f0420578615bc5ccece9060b28aed980b8420d5bc9b,蓝牙/车载电话,C003,选装,64,True
+v042,766d07ecffd6136e92f2205021c422e4695314928748102248bb246565863175,语音识别控制系统,C001,不配备,1062,True
+v042,766d07ecffd6136e92f2205021c422e4695314928748102248bb246565863175,语音识别控制系统,C002,提供（供给状态未注明）,7,False
+v042,766d07ecffd6136e92f2205021c422e4695314928748102248bb246565863175,语音识别控制系统,C003,标配,3407,True
+v042,766d07ecffd6136e92f2205021c422e4695314928748102248bb246565863175,语音识别控制系统,C004,选装,71,True
+v042,766d07ecffd6136e92f2205021c422e4695314928748102248bb246565863175,语音识别控制系统,C005,选装+标配,4,False
+v043,6ed05ff609c3abd42829a7268168d4eb479a507910b4d07016bd35d3fa1e660e,车联网,C001,不配备,1042,True
+v043,6ed05ff609c3abd42829a7268168d4eb479a507910b4d07016bd35d3fa1e660e,车联网,C002,标配,3652,True
+v043,6ed05ff609c3abd42829a7268168d4eb479a507910b4d07016bd35d3fa1e660e,车联网,C003,选装,36,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C001,"O[充电管理,数字钥匙,服务预约,车辆监控,远程控制]",3,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C002,"O[充电管理,数字钥匙,远程控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C003,"O[充电管理,服务预约,车辆监控,远程控制]",14,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C004,"O[车况查询/诊断,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C005,"S[充电管理,加热,座椅加热,座椅通风,空调控制,车主服务,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制,预约保养/维修]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C006,"S[充电管理,加热,座椅加热,座椅通风,空调控制,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制]",3,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C007,"S[充电管理,加热,座椅加热,空调控制,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C008,"S[充电管理,加热,空调控制,车况查询/诊断,车辆启动,车辆定位/寻车,车门控制]",9,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C009,"S[充电管理,座椅加热,座椅通风,空调控制,车主服务(查找充电桩、加油站、停车场等),车况查询/诊断,车辆启动,车辆定位/寻车,车门控制,预约保养/维修]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C010,"S[充电管理,座椅加热,座椅通风,空调控制,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C011,"S[充电管理,座椅加热,空调控制,车主服务(查找充电桩、加油站、停车场等),车况查询/诊断,车灯控制,车窗控制,车辆启动,车辆定位/寻车,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C012,"S[充电管理,座椅加热,空调控制,车况查询/诊断,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C013,"S[充电管理,数字钥匙,服务预约,车辆监控,远程控制]",1770,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C014,"S[充电管理,数字钥匙,服务预约,车辆监控]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C015,"S[充电管理,数字钥匙,服务预约,远程控制]",26,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C016,"S[充电管理,数字钥匙,服务预约]",7,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C017,"S[充电管理,数字钥匙,车辆监控,远程控制]",48,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C018,"S[充电管理,数字钥匙,远程控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C019,"S[充电管理,服务预约,车辆监控,远程控制]",488,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C020,"S[充电管理,服务预约,车辆监控,远程控制];O[数字钥匙]",15,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C021,"S[充电管理,服务预约,车辆监控]",21,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C022,"S[充电管理,服务预约,远程控制]",31,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C023,"S[充电管理,服务预约]",6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C024,"S[充电管理,空调控制,车主服务(查找充电桩、加油站、停车场等),车况查询/诊断,车辆启动,车辆定位/寻车,车门控制,预约保养/维修]",6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C025,"S[充电管理,空调控制,车主服务(查找充电桩、加油站、停车场等),车况查询/诊断,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C026,"S[充电管理,空调控制,车况查询/诊断,车灯控制,车窗控制,车辆启动,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C027,"S[充电管理,空调控制,车况查询/诊断,车灯控制,车窗控制,车辆定位/寻车,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C028,"S[充电管理,空调控制,车况查询/诊断,车灯控制,车辆启动,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C029,"S[充电管理,空调控制,车况查询/诊断,车灯控制,车辆定位/寻车,车门控制]",13,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C030,"S[充电管理,空调控制,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制,预约保养/维修]",6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C031,"S[充电管理,空调控制,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制]",4,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C032,"S[充电管理,空调控制,车况查询/诊断,车窗控制,车辆定位/寻车,车门控制]",6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C033,"S[充电管理,空调控制,车况查询/诊断,车辆启动,车辆定位/寻车,车门控制,预约保养/维修]",7,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C034,"S[充电管理,空调控制,车况查询/诊断,车辆启动,车辆定位/寻车,车门控制]",37,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C035,"S[充电管理,空调控制,车况查询/诊断,车辆启动,车辆定位/寻车,车门控制];O[加热]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C036,"S[充电管理,空调控制,车况查询/诊断,车辆启动,车辆定位/寻车,预约保养/维修]",3,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C037,"S[充电管理,空调控制,车况查询/诊断,车辆启动,车门控制]",5,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C038,"S[充电管理,空调控制,车况查询/诊断,车辆定位/寻车,车门控制]",13,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C039,"S[充电管理,空调控制,车况查询/诊断,车辆定位/寻车]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C040,"S[充电管理,空调控制,车灯控制,车窗控制,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C041,"S[充电管理,空调控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C042,"S[充电管理,车况查询/诊断,车辆启动,车辆定位/寻车,车门控制,预约保养/维修]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C043,"S[充电管理,车况查询/诊断,车辆定位/寻车,车门控制]",11,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C044,"S[充电管理,车况查询/诊断,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C045,"S[充电管理,车辆监控,远程控制]",94,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C046,"S[充电管理,车辆监控,远程控制];O[服务预约]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C047,"S[充电管理,车辆监控]",42,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C048,"S[充电管理,远程控制]",19,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C049,"S[座椅加热,空调控制,车况查询/诊断,车辆启动,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C050,"S[数字钥匙,服务预约,车辆监控,远程控制]",10,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C051,"S[数字钥匙,服务预约,远程控制];O[车辆监控]",5,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C052,"S[数字钥匙,车辆监控,远程控制]",9,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C053,"S[服务预约,车辆监控,远程控制]",20,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C054,S[服务预约],7,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C055,"S[空调控制,车主服务(查找充电桩、加油站、停车场等),车况查询/诊断,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C056,"S[空调控制,车况查询/诊断,车灯控制,车窗控制,车辆定位/寻车,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C057,"S[空调控制,车况查询/诊断,车窗控制,车辆启动,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C058,"S[空调控制,车况查询/诊断,车辆启动,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C059,"S[空调控制,车况查询/诊断,车辆启动,车辆定位/寻车]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C060,"S[空调控制,车况查询/诊断,车辆启动,车门控制];O[座椅加热]",4,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C061,"S[空调控制,车况查询/诊断,车辆定位/寻车]",4,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C062,"S[空调控制,车况查询/诊断,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C063,"S[空调控制,车灯控制,车辆定位/寻车,车门控制]",6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C064,"S[空调控制,车辆启动,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C065,"S[空调控制,车辆启动,车门控制]",1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C066,"S[车况查询/诊断,车辆定位/寻车,车门控制]",2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C067,"S[车辆监控,远程控制]",33,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C068,S[车辆监控],6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C069,S[远程控制],31,True
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C070,U[充电管理车况查询/诊断车辆定位/寻车车主服务(查找充电桩、加油站、停车场等)],2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C071,U[车辆启动],2,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C072,U[车门控制充电管理空调控制车况查询/诊断车辆定位/寻车],5,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C073,U[车门控制车窗控制空调控制车况查询/诊断车辆定位/寻车],4,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C074,U[车门控制车窗控制车辆启动充电管理空调控制车况查询/诊断车辆定位/寻车预约保养/维修],6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C075,U[车门控制车辆启动充电管理空调控制车况查询/诊断车辆定位/寻车],5,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C076,U[车门控制车辆启动充电管理空调控制车况查询/诊断车辆定位/寻车车主服务(查找充电桩、加油站、停车场等)],6,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C077,U[车门控制车辆启动充电管理空调控制车况查询/诊断车辆定位/寻车车主服务(查找充电桩、加油站、停车场等)预约保养/维修],1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C078,不配备,1383,True
+v045,358bf6445066c3586a2cf0ad9c9827be4f45757cd364e7d1f174fe657f342563,高精度地图,C001,不配备,4352,True
+v045,358bf6445066c3586a2cf0ad9c9827be4f45757cd364e7d1f174fe657f342563,高精度地图,C002,标配,295,True
+v045,358bf6445066c3586a2cf0ad9c9827be4f45757cd364e7d1f174fe657f342563,高精度地图,C003,选装,70,True
+v046,06f113b1601180bccc6919c9eed7b3e77db8c2997df0fc1af67db7de53c43be3,前大灯雨雾模式,C001,不配备,4510,True
+v046,06f113b1601180bccc6919c9eed7b3e77db8c2997df0fc1af67db7de53c43be3,前大灯雨雾模式,C002,标配,213,True
+v046,06f113b1601180bccc6919c9eed7b3e77db8c2997df0fc1af67db7de53c43be3,前大灯雨雾模式,C003,选装,18,False
+v047,97789693295fc20c7ad03386b0d19c72c006aa5254337111334b84b7ac12cea8,前雾灯,C001,不配备,4157,True
+v047,97789693295fc20c7ad03386b0d19c72c006aa5254337111334b84b7ac12cea8,前雾灯,C002,提供（供给状态未注明）,53,False
+v047,97789693295fc20c7ad03386b0d19c72c006aa5254337111334b84b7ac12cea8,前雾灯,C003,标配,486,True
+v047,97789693295fc20c7ad03386b0d19c72c006aa5254337111334b84b7ac12cea8,前雾灯,C004,选装,35,True
+v048,3c55bf9c92ef069c21cd7e0dad75959f977f5ff04174aafec5332bedbc710897,大灯延时关闭,C001,不配备,825,True
+v048,3c55bf9c92ef069c21cd7e0dad75959f977f5ff04174aafec5332bedbc710897,大灯延时关闭,C002,标配,3909,True
+v048,3c55bf9c92ef069c21cd7e0dad75959f977f5ff04174aafec5332bedbc710897,大灯延时关闭,C003,选装,5,False
+v049,e5b3d0921589f3c6811038f088301787b5ea0b46794504a0cda19cee07bc4b5a,大灯随动转向(AFS),C001,不配备,4362,True
+v049,e5b3d0921589f3c6811038f088301787b5ea0b46794504a0cda19cee07bc4b5a,大灯随动转向(AFS),C002,标配,334,True
+v049,e5b3d0921589f3c6811038f088301787b5ea0b46794504a0cda19cee07bc4b5a,大灯随动转向(AFS),C003,选装,35,True
+v050,3819d37827224add9f6128b6faa247adc586b93a8922b868dab7dc6314a5aa86,日间行车灯,C001,不配备,971,True
+v050,3819d37827224add9f6128b6faa247adc586b93a8922b868dab7dc6314a5aa86,日间行车灯,C002,标配,3695,True
+v050,3819d37827224add9f6128b6faa247adc586b93a8922b868dab7dc6314a5aa86,日间行车灯,C003,选装,46,True
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C001,O[像素式],1,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C002,O[可编程智能交互灯],7,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C003,O[可编程智能大灯],2,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C004,O[矩阵式],49,True
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C005,S[AI交互像素灯],3,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C006,S[像素式],32,True
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C007,S[几何多光束],30,True
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C008,S[可编程智能大灯],6,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C009,S[矩阵式],366,True
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C010,S[矩阵式];O[像素式],4,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C011,U[像素式],9,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C012,U[可编程智能大灯],1,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C013,U[数字式],16,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C014,U[矩阵式],54,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C015,不配备,4049,True
+v052,1dcb1ff08e2cad6c952277a0e6256629cdd1dd26eae1105a030adbe64064a91f,自动大灯,C001,不配备,1402,True
+v052,1dcb1ff08e2cad6c952277a0e6256629cdd1dd26eae1105a030adbe64064a91f,自动大灯,C002,标配,3308,True
+v052,1dcb1ff08e2cad6c952277a0e6256629cdd1dd26eae1105a030adbe64064a91f,自动大灯,C003,选装,29,True
+v053,3f8df0c4dbb1d98c4f23d0784fbaa7a79323e92a68c2c8bf1c70deeac8535083,自适应远近光,C001,不配备,2634,True
+v053,3f8df0c4dbb1d98c4f23d0784fbaa7a79323e92a68c2c8bf1c70deeac8535083,自适应远近光,C002,标配,1992,True
+v053,3f8df0c4dbb1d98c4f23d0784fbaa7a79323e92a68c2c8bf1c70deeac8535083,自适应远近光,C003,选装,132,True
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C001,"O[单色,多色]",3,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C002,O[单色],1,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C003,O[多色],48,True
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C004,S[1600万色],1,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C005,S[1680万色],6,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C006,S[单色],166,True
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C007,S[单色];O[30色 (6000元)],4,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C008,S[单色];O[多色],13,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C009,S[多色],1505,True
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C010,S[多色];O[单色],1,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C011,U[单色],12,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C012,U[多色],250,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C013,不配备,2735,True
+v055,2170119040c7e5a2ac1c36f19be9dbb88a8ef4dbd2073e3a118b15b7f24b2a29,转向辅助灯,C001,不配备,3934,True
+v055,2170119040c7e5a2ac1c36f19be9dbb88a8ef4dbd2073e3a118b15b7f24b2a29,转向辅助灯,C002,标配,754,True
+v055,2170119040c7e5a2ac1c36f19be9dbb88a8ef4dbd2073e3a118b15b7f24b2a29,转向辅助灯,C003,选装,33,True
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C001,O[LED],1,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C002,S[LED],2929,True
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C003,S[LED];O[卤素],2,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C004,S[卤素],1068,True
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C005,S[卤素];O[LED],40,True
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C006,S[卤素];O[氙气],1,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C007,S[氙气],17,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C008,U[LED],521,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C009,U[卤素],190,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C010,不配备,1,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C001,O[LED],1,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C002,S[LED],2884,True
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C003,S[LED];O[卤素],2,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C004,S[LED];O[激光],4,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C005,S[卤素],1103,True
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C006,S[卤素];O[LED],39,True
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C007,S[卤素];O[氙气],1,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C008,S[氙气],17,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C009,S[激光],7,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C010,U[LED],516,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C011,U[卤素],191,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C012,U[激光],2,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C013,不配备,1,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C001,"O[流媒体,自动防眩目]",4,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C002,O[流媒体],4,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C003,O[自动防眩目],69,True
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C004,"S[手动防眩目,流媒体]",1,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C005,"S[手动防眩目,自动防眩目]",6,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C006,S[手动防眩目];O[自动防眩目],2,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C007,"S[流媒体,自动防眩目]",233,True
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C008,S[自动防眩目],1101,True
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C009,S[自动防眩目];O[流媒体],25,True
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C010,U[手动防眩目],424,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C011,U[流媒体],1,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C012,U[自动防眩目],191,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C013,不配备,2671,True
+v059,8a6a2919007550e685162c213c3d5ed3ec41d536e21a3783cf24d03a78f3e695,后雨刷,C001,不配备,2998,True
+v059,8a6a2919007550e685162c213c3d5ed3ec41d536e21a3783cf24d03a78f3e695,后雨刷,C002,标配,1732,True
+v059,8a6a2919007550e685162c213c3d5ed3ec41d536e21a3783cf24d03a78f3e695,后雨刷,C003,选装,18,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C001,"O[加热,电动折叠,电动调节,自动防眩目,记忆]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C002,O[电动调节],12,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C003,"S[倒车自动下翻,加热,流媒体,电动折叠,电动调节,自动防眩目,记忆,锁车自动折叠]",10,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C004,"S[倒车自动下翻,加热,电动折叠,电动调节 图示,记忆,锁车自动折叠]",4,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C005,"S[倒车自动下翻,加热,电动折叠,电动调节,自动防眩目 (3000元),记忆,锁车自动折叠]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C006,"S[倒车自动下翻,加热,电动折叠,电动调节,自动防眩目,记忆,锁车自动折叠]",319,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C007,"S[倒车自动下翻,加热,电动折叠,电动调节,自动防眩目,记忆,锁车自动折叠];O[流媒体]",23,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C008,"S[倒车自动下翻,加热,电动折叠,电动调节,自动防眩目,锁车自动折叠]",5,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C009,"S[倒车自动下翻,加热,电动折叠,电动调节,自动防眩目,锁车自动折叠];O[记忆]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C010,"S[倒车自动下翻,加热,电动折叠,电动调节,记忆,锁车自动折叠]",974,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C011,"S[倒车自动下翻,加热,电动折叠,电动调节,记忆,锁车自动折叠];O[流媒体,自动防眩目]",23,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C012,"S[倒车自动下翻,加热,电动折叠,电动调节,记忆,锁车自动折叠];O[自动防眩目]",31,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C013,"S[倒车自动下翻,加热,电动折叠,电动调节,记忆]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C014,"S[倒车自动下翻,加热,电动折叠,电动调节,锁车自动折叠]",52,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C015,"S[倒车自动下翻,加热,电动折叠,电动调节,锁车自动折叠];O[自动防眩目,记忆]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C016,"S[倒车自动下翻,加热,电动折叠,电动调节,锁车自动折叠];O[自动防眩目]",4,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C017,"S[倒车自动下翻,加热,电动调节,自动防眩目,记忆];O[电动折叠,锁车自动折叠]",13,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C018,"S[倒车自动下翻,加热,电动调节,记忆]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C019,"S[倒车自动下翻,加热,电动调节]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C020,"S[倒车自动下翻,流媒体,电动调节,自动防眩目,记忆]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C021,"S[加热,流媒体,电动调节,自动防眩目]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C022,"S[加热,电动折叠,电动调节,自动防眩目,记忆,锁车自动折叠]",4,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C023,"S[加热,电动折叠,电动调节,自动防眩目,记忆]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C024,"S[加热,电动折叠,电动调节,自动防眩目,锁车自动折叠]",9,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C025,"S[加热,电动折叠,电动调节,自动防眩目]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C026,"S[加热,电动折叠,电动调节,记忆,锁车自动折叠]",54,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C027,"S[加热,电动折叠,电动调节,记忆,锁车自动折叠];O[倒车自动下翻,自动防眩目]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C028,"S[加热,电动折叠,电动调节,锁车自动折叠]",680,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C029,"S[加热,电动折叠,电动调节,锁车自动折叠];O[倒车自动下翻,记忆]",18,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C030,"S[加热,电动折叠,电动调节,锁车自动折叠];O[倒车自动下翻]",7,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C031,"S[加热,电动折叠,电动调节,锁车自动折叠];O[自动防眩目]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C032,"S[加热,电动折叠,电动调节,锁车自动折叠];O[记忆]",6,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C033,"S[加热,电动折叠,电动调节]",112,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C034,"S[加热,电动折叠,电动调节];O[倒车自动下翻,记忆,锁车自动折叠]",5,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C035,"S[加热,电动折叠,电动调节];O[记忆]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C036,"S[加热,电动折叠,电动调节];O[锁车自动折叠]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C037,"S[加热,电动折叠,电动调节|图示];O[倒车自动下翻,记忆,锁车自动折叠]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C038,"S[加热,电动折叠,电动调节图示,锁车自动折叠]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C039,"S[加热,电动折叠,电动调节图示,锁车自动折叠];O[倒车自动下翻,记忆]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C040,"S[加热,电动折叠,电动调节图示,锁车自动折叠];O[记忆]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C041,"S[加热,电动调节,记忆]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C042,"S[加热,电动调节]",596,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C043,"S[加热,电动调节];O[倒车自动下翻,电动折叠,自动防眩目,锁车自动折叠]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C044,"S[加热,电动调节];O[倒车自动下翻,电动折叠,记忆,锁车自动折叠]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C045,"S[加热,电动调节];O[倒车自动下翻,电动折叠,锁车自动折叠]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C046,"S[加热,电动调节];O[电动折叠,自动防眩目,记忆,锁车自动折叠]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C047,"S[加热,电动调节];O[电动折叠,锁车自动折叠]",8,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C048,"S[加热,电动调节|图示]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C049,"S[外后视镜倒车自动下翻,外后视镜加热,外后视镜电动折叠,外后视镜电动调节,外后视镜自动防眩目,外后视镜记忆,外后视镜锁车自动折叠]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C050,S[外后视镜电动调节],2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C051,S[外后视镜电动调节];O[外后视镜加热],3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C052,"S[流媒体,电动调节,自动防眩目]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C053,S[流媒体],1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C054,"S[电动折叠,电动调节,锁车自动折叠]",26,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C055,"S[电动折叠,电动调节]",12,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C056,S[电动折叠],2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C057,S[电动调节],801,True
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C058,"S[电动调节];O[倒车自动下翻,加热,电动折叠,自动防眩目,记忆,锁车自动折叠]",2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C059,"S[电动调节];O[倒车自动下翻,记忆]",1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C060,"S[电动调节];O[加热,电动折叠,记忆,锁车自动折叠]",5,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C061,"S[电动调节];O[加热,电动折叠,锁车自动折叠]",6,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C062,"S[电动调节];O[加热,记忆]",3,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C063,S[电动调节];O[加热],5,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C064,U[电动 调节 电动折叠 后视镜记忆 后视镜 加热 倒车自动下翻 锁车自动折叠],1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C065,U[电动调节 电动折叠 后视镜记忆 后视镜加热 倒车自动下翻 锁车自动折叠],1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C066,U[电动调节],50,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C067,U[电动调节后视镜加热],1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C068,U[电动调节电动折叠后视镜加热锁车自动折叠],17,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C069,U[电动调节电动折叠后视镜记忆后视镜加热倒车自动下翻锁车自动折叠],4,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C070,U[电动调节电动折叠后视镜记忆后视镜加热倒车自动下翻锁车自动折叠自动防眩目],5,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C071,U[电动调节电动折叠后视镜记忆后视镜加热锁车自动折叠],1,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C072,U[电动调节电动折叠后视镜记忆后视镜加热锁车自动折叠自动防眩目],2,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C073,不配备,363,True
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C001,O[全车(选装10500元)],4,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C002,O[全车(选装11400)],3,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C003,O[前排+后排],37,True
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C004,O[前排],6,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C005,S[前排+后排],467,True
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C006,S[前排],539,True
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C007,"S[前车窗,前风挡,后车窗]",13,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C008,"S[前车窗,前风挡]",82,True
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C009,"S[前车窗,后车窗]",5,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C010,U[全车],68,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C011,U[前排],10,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C012,U[前车窗],8,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C013,U[前风挡 前车窗],4,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C014,U[前风挡],12,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C015,U[前风挡前车窗],9,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C016,不配备,3443,True
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C001,"O[前排,后排]",1,False
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C002,O[前排],1,False
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C003,"S[前排,后排]",4233,True
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C004,S[前排],397,True
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C005,不配备,8,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C001,"O[主驾驶位+无照明,副驾驶位+无照明]",1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C002,"O[主驾驶位+有照明,副驾驶位+有照明]",4,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C003,"S[主驾驶+照明灯,副驾驶+照明灯]",256,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C004,"S[主驾驶+照明灯,副驾驶]",1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C005,"S[主驾驶,副驾驶]",133,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C006,"S[主驾驶,副驾驶];O[主驾驶+照明灯]",1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C007,"S[主驾驶位+无照明,副驾驶位+无照明]",1086,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C008,"S[主驾驶位+无照明,副驾驶位+无照明];O[副驾驶位+有照明]",4,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C009,"S[主驾驶位+无照明,副驾驶位+有照明]",5,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C010,S[主驾驶位+无照明],151,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C011,S[主驾驶位+无照明];O[副驾驶位+无照明],1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C012,S[主驾驶位+无照明];O[副驾驶位+有照明],1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C013,"S[主驾驶位+有照明,副驾驶位+无照明]",26,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C014,"S[主驾驶位+有照明,副驾驶位+有照明,后排+无照明]",1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C015,"S[主驾驶位+有照明,副驾驶位+有照明,后排+有照明]",15,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C016,"S[主驾驶位+有照明,副驾驶位+有照明]",2036,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C017,S[主驾驶位+有照明],6,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C018,S[副驾驶位+无照明],334,True
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C019,S[副驾驶位+有照明],1,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C020,U[主驾驶+照明灯副驾驶+照明灯],9,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C021,U[主驾驶],15,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C022,U[副驾驶],43,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C023,U[副驾驶位+无照明],2,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C024,不配备,462,True
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C001,O[全车],6,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C002,S[主驾驶位],285,True
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C003,S[主驾驶位];O[全车],12,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C004,S[全车],2715,True
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C005,S[全车];O[主驾驶位],2,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C006,S[前排],66,True
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C007,U[主驾驶],1,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C008,U[全车],490,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C009,U[前排],18,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C010,U[驾驶位],2,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C011,U[驾驶席],1,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C012,不配备,1129,True
+v065,5f6887a09fa0d6efc3b3c04b8f5e3b530aa3e10b34f4765a3e6323d88b7af30c,车窗防夹手功能,C001,不配备,1136,True
+v065,5f6887a09fa0d6efc3b3c04b8f5e3b530aa3e10b34f4765a3e6323d88b7af30c,车窗防夹手功能,C002,提供（供给状态未注明）,372,False
+v065,5f6887a09fa0d6efc3b3c04b8f5e3b530aa3e10b34f4765a3e6323d88b7af30c,车窗防夹手功能,C003,标配,3222,True
+v065,5f6887a09fa0d6efc3b3c04b8f5e3b530aa3e10b34f4765a3e6323d88b7af30c,车窗防夹手功能,C004,选装,7,False
+v066,9e216e33f89caf1f1055306a3fa6c3922acee2ac775eeb0a68bc29bfb56bf465,雨量感应式雨刷,C001,不配备,2235,True
+v066,9e216e33f89caf1f1055306a3fa6c3922acee2ac775eeb0a68bc29bfb56bf465,雨量感应式雨刷,C002,标配,2485,True
+v066,9e216e33f89caf1f1055306a3fa6c3922acee2ac775eeb0a68bc29bfb56bf465,雨量感应式雨刷,C003,选装,33,True
+v067,f131eb56843354b1b83109f792cc401196ea4f26c7e1a403e2e26c059a7238fa,后排出风口,C001,不配备,1635,True
+v067,f131eb56843354b1b83109f792cc401196ea4f26c7e1a403e2e26c059a7238fa,后排出风口,C002,标配,3093,True
+v067,f131eb56843354b1b83109f792cc401196ea4f26c7e1a403e2e26c059a7238fa,后排出风口,C003,选装,4,False
+v068,748efe1ea3c515064dccc3503529e31facd0a69b92d9175356b61ff8300c692c,后排独立空调,C001,不配备,3988,True
+v068,748efe1ea3c515064dccc3503529e31facd0a69b92d9175356b61ff8300c692c,后排独立空调,C002,标配,702,True
+v068,748efe1ea3c515064dccc3503529e31facd0a69b92d9175356b61ff8300c692c,后排独立空调,C003,选装,55,True
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C001,O[双区],2,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C002,S[三区],357,True
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C003,S[双区],1332,True
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C004,S[双区];O[三区],14,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C005,S[双区];O[四区及以上],27,True
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C006,S[四区及以上],127,True
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C007,U[三区],22,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C008,U[双区],87,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C009,U[四区及以上],4,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C010,不配备,2618,True
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C001,O[手动],4,False
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C002,O[自动],1,False
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C003,S[手动],1045,True
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C004,S[手动];O[自动],3,False
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C005,S[自动],2979,True
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C006,U[手动],196,False
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C007,U[自动],506,False
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C008,不配备,32,True
+v071,5142f56a4385a3d1394db773bcbf7476675267a8ccc0eae59cf422f411119b82,负离子发生器,C001,不配备,3804,True
+v071,5142f56a4385a3d1394db773bcbf7476675267a8ccc0eae59cf422f411119b82,负离子发生器,C002,标配,893,True
+v071,5142f56a4385a3d1394db773bcbf7476675267a8ccc0eae59cf422f411119b82,负离子发生器,C003,选装,37,True
+v072,71e597991862f0df6981ee7c515bd812e65241706062e624b5c4d996167c549a,车内PM2.5过滤装置,C001,不配备,1654,True
+v072,71e597991862f0df6981ee7c515bd812e65241706062e624b5c4d996167c549a,车内PM2.5过滤装置,C002,标配,3066,True
+v072,71e597991862f0df6981ee7c515bd812e65241706062e624b5c4d996167c549a,车内PM2.5过滤装置,C003,选装,27,True
+v073,14fbce5ca2b0fd1e9604130937dbfea365943dfd859e534817ca708acb3a4b4f,车内香氛装置,C001,不配备,4050,True
+v073,14fbce5ca2b0fd1e9604130937dbfea365943dfd859e534817ca708acb3a4b4f,车内香氛装置,C002,标配,528,True
+v073,14fbce5ca2b0fd1e9604130937dbfea365943dfd859e534817ca708acb3a4b4f,车内香氛装置,C003,选装,159,True
+v074,90b4450b13da69949bc7b1b97214b1a3fedc5b51702fb974970a98ca888e584c,车载冰箱,C001,不配备,4490,True
+v074,90b4450b13da69949bc7b1b97214b1a3fedc5b51702fb974970a98ca888e584c,车载冰箱,C002,标配,170,True
+v074,90b4450b13da69949bc7b1b97214b1a3fedc5b51702fb974970a98ca888e584c,车载冰箱,C003,选装,79,True
+v075,2337a14e11f2b43dc396b5132e2e940310dfccc6ab2b98bf05a90ba9078b7115,车载空气净化器,C001,不配备,3313,True
+v075,2337a14e11f2b43dc396b5132e2e940310dfccc6ab2b98bf05a90ba9078b7115,车载空气净化器,C002,标配,1411,True
+v075,2337a14e11f2b43dc396b5132e2e940310dfccc6ab2b98bf05a90ba9078b7115,车载空气净化器,C003,选装,28,True
+v076,5f261b44020623b40f3f3a6e449d5ea9f043ee043b90e1b7cf10835218c73be7,主动降噪,C001,不配备,4564,True
+v076,5f261b44020623b40f3f3a6e449d5ea9f043ee043b90e1b7cf10835218c73be7,主动降噪,C002,标配,158,True
+v076,5f261b44020623b40f3f3a6e449d5ea9f043ee043b90e1b7cf10835218c73be7,主动降噪,C003,选装,13,False
+v077,629386a1a7c1322cdc0e1672998c8bf009afb415fe21f45703be97a5eb1c1ab5,内置行车记录仪,C001,不配备,2816,True
+v077,629386a1a7c1322cdc0e1672998c8bf009afb415fe21f45703be97a5eb1c1ab5,内置行车记录仪,C002,标配,1752,True
+v077,629386a1a7c1322cdc0e1672998c8bf009afb415fe21f45703be97a5eb1c1ab5,内置行车记录仪,C003,选装,165,True
+v078,5ca0a377c5e01621167bc76c3d7db457dc37faa7764ac4b1d2c12303c38fb7fe,感应式后尾门,C001,不配备,3675,True
+v078,5ca0a377c5e01621167bc76c3d7db457dc37faa7764ac4b1d2c12303c38fb7fe,感应式后尾门,C002,标配,912,True
+v078,5ca0a377c5e01621167bc76c3d7db457dc37faa7764ac4b1d2c12303c38fb7fe,感应式后尾门,C003,选装,135,True
+v079,204e6d6094a173a8f107df21fd0f04a06a8ef5a2a53638dbe44c44f484dce646,手机无线充电,C001,不配备,2501,True
+v079,204e6d6094a173a8f107df21fd0f04a06a8ef5a2a53638dbe44c44f484dce646,手机无线充电,C002,提供（供给状态未注明）,257,False
+v079,204e6d6094a173a8f107df21fd0f04a06a8ef5a2a53638dbe44c44f484dce646,手机无线充电,C003,标配,1893,True
+v079,204e6d6094a173a8f107df21fd0f04a06a8ef5a2a53638dbe44c44f484dce646,手机无线充电,C004,选装,73,True
+v080,c9f54b2076142d7ada427059762406f5ec9ca48f78386b1751a2efd9a4ab1ead,抬头显示系统(HUD),C001,不配备,3754,True
+v080,c9f54b2076142d7ada427059762406f5ec9ca48f78386b1751a2efd9a4ab1ead,抬头显示系统(HUD),C002,标配,741,True
+v080,c9f54b2076142d7ada427059762406f5ec9ca48f78386b1751a2efd9a4ab1ead,抬头显示系统(HUD),C003,选装,240,True
+v081,d2be58444a3f6640901a1492bb5f9c19e598ae603d9a6a6f336daec9cdaf16a1,无钥匙启动,C001,不配备,646,True
+v081,d2be58444a3f6640901a1492bb5f9c19e598ae603d9a6a6f336daec9cdaf16a1,无钥匙启动,C002,标配,4069,True
+v081,d2be58444a3f6640901a1492bb5f9c19e598ae603d9a6a6f336daec9cdaf16a1,无钥匙启动,C003,选装,20,True
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C001,O[主驾驶位],7,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C002,O[全车],30,True
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C003,O[前排],19,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C004,O[驾驶位],1,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C005,S[主驾驶位],784,True
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C006,S[主驾驶位|图示],3,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C007,S[全车],1141,True
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C008,S[前排],1041,True
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C009,S[前排];O[全车],17,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C010,S[前排|图示],4,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C011,S[前排图示],7,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C012,U[主驾驶位],11,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C013,U[全车],110,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C014,U[前排],123,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C015,U[驾驶位],78,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C016,不配备,1197,True
+v083,6866f2461c4847a6454820ffe77fdd30927c3ddff937906ae6db32c3f3fc1c5e,电动后尾门,C001,不配备,2587,True
+v083,6866f2461c4847a6454820ffe77fdd30927c3ddff937906ae6db32c3f3fc1c5e,电动后尾门,C002,标配,1965,True
+v083,6866f2461c4847a6454820ffe77fdd30927c3ddff937906ae6db32c3f3fc1c5e,电动后尾门,C003,选装,164,True
+v084,5ec125dfdda8078fe72182c94e8de5cf64c2dc5330e52a45c308d05c1bbb5a9e,电动后尾门位置记忆,C001,不配备,2739,True
+v084,5ec125dfdda8078fe72182c94e8de5cf64c2dc5330e52a45c308d05c1bbb5a9e,电动后尾门位置记忆,C002,标配,1829,True
+v084,5ec125dfdda8078fe72182c94e8de5cf64c2dc5330e52a45c308d05c1bbb5a9e,电动后尾门位置记忆,C003,选装,137,True
+v085,8f7cb4e2c3778a86c57d282e61fb6e63f5b3f981380ff4a9ac0ca29c66a89141,电动吸合门,C001,不配备,4307,True
+v085,8f7cb4e2c3778a86c57d282e61fb6e63f5b3f981380ff4a9ac0ca29c66a89141,电动吸合门,C002,提供（供给状态未注明）,44,False
+v085,8f7cb4e2c3778a86c57d282e61fb6e63f5b3f981380ff4a9ac0ca29c66a89141,电动吸合门,C003,标配,290,True
+v085,8f7cb4e2c3778a86c57d282e61fb6e63f5b3f981380ff4a9ac0ca29c66a89141,电动吸合门,C004,选装,76,True
+v086,819170c4169b1228904d749bd60cb2d6b78ca30a76bd4704ab0df5a1ebd46fbb,行李舱12V电源接口,C001,不配备,3578,True
+v086,819170c4169b1228904d749bd60cb2d6b78ca30a76bd4704ab0df5a1ebd46fbb,行李舱12V电源接口,C002,标配,1156,True
+v086,819170c4169b1228904d749bd60cb2d6b78ca30a76bd4704ab0df5a1ebd46fbb,行李舱12V电源接口,C003,选装,2,False
+v087,efc3896a2fbfb306edfaf4cb0c21c1ed89303b013b77931b3f402af795e8131b,车辆召唤功能,C001,不配备,4419,True
+v087,efc3896a2fbfb306edfaf4cb0c21c1ed89303b013b77931b3f402af795e8131b,车辆召唤功能,C002,标配,138,True
+v087,efc3896a2fbfb306edfaf4cb0c21c1ed89303b013b77931b3f402af795e8131b,车辆召唤功能,C003,选装,168,True
+v088,becc1319a32f3fef9186d47dc43a62ecaa56fc1bdb27d491692e83386d0877ed,远程启动,C001,不配备,1237,True
+v088,becc1319a32f3fef9186d47dc43a62ecaa56fc1bdb27d491692e83386d0877ed,远程启动,C002,标配,3400,True
+v088,becc1319a32f3fef9186d47dc43a62ecaa56fc1bdb27d491692e83386d0877ed,远程启动,C003,选装,47,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C001,"O[手机蓝牙钥匙,智能遥控钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C002,"S[NFC/RFID钥匙,UWB数字钥匙,手机蓝牙钥匙,星闪数字钥匙,智能遥控钥匙]",2,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C003,"S[NFC/RFID钥匙,UWB数字钥匙,手机蓝牙钥匙,智能遥控钥匙]",153,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C004,"S[NFC/RFID钥匙,UWB数字钥匙,手机蓝牙钥匙]",49,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C005,"S[NFC/RFID钥匙,UWB数字钥匙,手机蓝牙钥匙];O[智能遥控钥匙]",24,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C006,"S[NFC/RFID钥匙,UWB数字钥匙,智能遥控钥匙]",45,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C007,"S[NFC/RFID钥匙,UWB数字钥匙]",24,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C008,"S[NFC/RFID钥匙,手机蓝牙钥匙,星闪数字钥匙];O[智能遥控钥匙]",4,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C009,"S[NFC/RFID钥匙,手机蓝牙钥匙,智能遥控钥匙]",383,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C010,"S[NFC/RFID钥匙,手机蓝牙钥匙,智能遥控钥匙];O[UWB数字钥匙]",2,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C011,"S[NFC/RFID钥匙,手机蓝牙钥匙]",125,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C012,"S[NFC/RFID钥匙,手机蓝牙钥匙];O[UWB数字钥匙]",4,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C013,"S[NFC/RFID钥匙,手机蓝牙钥匙];O[智能遥控钥匙]",82,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C014,"S[NFC/RFID钥匙,普通遥控钥匙,智能遥控钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C015,"S[NFC/RFID钥匙,普通遥控钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C016,"S[NFC/RFID钥匙,普通遥控钥匙];O[UWB数字钥匙,智能遥控钥匙]",2,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C017,"S[NFC/RFID钥匙,智能遥控钥匙]",22,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C018,S[NFC/RFID钥匙];O[手机蓝牙钥匙],1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C019,"S[NFC钥匙,蓝牙钥匙,遥控钥匙]",5,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C020,"S[UWB数字钥匙,手机蓝牙钥匙,智能遥控钥匙]",43,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C021,"S[UWB数字钥匙,智能遥控钥匙]",15,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C022,"S[UWB数字钥匙,蓝牙钥匙,遥控钥匙]",2,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C023,"S[UWB数字钥匙,遥控钥匙]",8,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C024,"S[手机蓝牙钥匙,普通遥控钥匙]",119,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C025,"S[手机蓝牙钥匙,智能遥控钥匙]",917,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C026,"S[手机蓝牙钥匙,智能遥控钥匙];O[NFC/RFID钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C027,S[手机蓝牙钥匙],4,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C028,S[手机蓝牙钥匙];O[智能遥控钥匙],1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C029,S[普通遥控钥匙],874,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C030,"S[普通遥控钥匙];O[NFC/RFID钥匙,UWB数字钥匙,智能遥控钥匙]",5,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C031,"S[普通遥控钥匙];O[NFC/RFID钥匙,手机蓝牙钥匙,智能遥控钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C032,"S[普通遥控钥匙];O[NFC/RFID钥匙,智能遥控钥匙]",5,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C033,"S[普通遥控钥匙];O[手机蓝牙钥匙,智能遥控钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C034,S[普通遥控钥匙];O[手机蓝牙钥匙],1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C035,S[普通遥控钥匙];O[智能遥控钥匙],20,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C036,S[智能遥控钥匙],1086,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C037,"S[智能遥控钥匙];O[NFC/RFID钥匙,UWB数字钥匙]",1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C038,S[智能遥控钥匙];O[UWB数字钥匙],4,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C039,S[智能遥控钥匙];O[手机蓝牙钥匙],13,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C040,"S[蓝牙钥匙,遥控钥匙]",142,True
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C041,S[遥控钥匙];O[蓝牙钥匙],4,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C042,U[普通遥控钥匙],10,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C043,U[智能遥控钥匙],2,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C044,U[蓝牙钥匙],1,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C045,U[遥控钥匙],322,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C046,U[遥控钥匙蓝牙钥匙],9,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C047,不配备,22,True
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C001,"O[前排,后排]",1,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C002,O[前排],17,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C003,O[前排侧气囊],11,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C004,"S[前排,后排]",284,True
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C005,S[前排],2264,True
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C006,S[前排];O[后排],29,True
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C007,"S[前排侧气囊,后排侧气囊]",30,True
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C008,S[前排侧气囊],279,True
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C009,S[前排侧气囊];O[(3100元)],7,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C010,S[前排侧气囊];O[后排侧气囊],9,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C011,不配备,1470,True
+v091,c9cb43f4e954fd00727b5883b79ac84f6b90ac988b9249068a764af774eff788,侧安全气帘,C001,不配备,2185,True
+v091,c9cb43f4e954fd00727b5883b79ac84f6b90ac988b9249068a764af774eff788,侧安全气帘,C002,标配,2435,True
+v091,c9cb43f4e954fd00727b5883b79ac84f6b90ac988b9249068a764af774eff788,侧安全气帘,C003,选装,38,True
+v092,3d59cb4b89f00e6b43e87017b8c4d81caba43bbbb203bffa382980cb73ac1f93,安全轮胎,C001,不配备,4483,True
+v092,3d59cb4b89f00e6b43e87017b8c4d81caba43bbbb203bffa382980cb73ac1f93,安全轮胎,C002,标配,154,True
+v092,3d59cb4b89f00e6b43e87017b8c4d81caba43bbbb203bffa382980cb73ac1f93,安全轮胎,C003,选装,65,True
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C001,O[胎压显示],9,False
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C002,S[胎压报警],949,True
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C003,S[胎压显示],2864,True
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C004,U[胎压报警],155,False
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C005,U[胎压显示],502,False
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C006,不配备,249,True
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C001,U[145/60 R13],7,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C002,U[145/70 R12],110,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C003,U[145/80 R13],7,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C004,U[155/60 R15],7,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C005,U[155/65 R13],60,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C006,U[155/65 R14],20,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C007,U[155/70 R13],30,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C008,U[155/70 R19],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C009,U[165/50 R15],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C010,U[165/55 R12],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C011,U[165/55 R15],5,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C012,U[165/60 R14],18,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C013,U[165/65 R13],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C014,U[165/65 R14],106,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C015,U[165/65 R15],101,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C016,U[165/70 R14],64,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C017,U[175/55 R15],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C018,U[175/55 R16],38,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C019,U[175/60 R13],11,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C020,U[175/60 R14],5,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C021,U[175/60 R15],104,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C022,U[175/65 R13],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C023,U[175/65 R14],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C024,U[175/65 R15],8,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C025,U[175/70 R14],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C026,U[185/55 R15],30,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C027,U[185/55 R16],24,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C028,U[185/60 R15],34,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C029,U[185/65 R15],69,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C030,U[195 R 15C],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C031,U[195 R15C],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C032,U[195/45 R17],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C033,U[195/50 R15],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C034,U[195/50 R16],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C035,U[195/50 R18],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C036,U[195/55 R16],7,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C037,U[195/60 R15],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C038,U[195/60 R16],40,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C039,U[195/65 R15],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C040,U[195/65 R16],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C041,U[195/70 R15LT],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C042,U[195/70 R15],13,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C043,U[205/45 R17],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C044,U[205/50 R16],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C045,U[205/50 R17],100,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C046,U[205/55 R16],83,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C047,U[205/55 R17],29,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C048,U[205/60 R16],219,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C049,U[205/65 R15],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C050,U[205/65 R16],16,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C051,U[205/70 R15],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C052,U[205/80 R16],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C053,U[215/45 R18],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C054,U[215/45 R20],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C055,U[215/50 R16],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C056,U[215/50 R17],149,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C057,U[215/50 R18],91,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C058,U[215/55 R16],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C059,U[215/55 R17],319,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C060,U[215/55 R18],104,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C061,U[215/60 R16],43,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C062,U[215/60 R17],120,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C063,U[215/65 R16],29,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C064,U[215/65 R17],14,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C065,U[215/70 R16],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C066,U[225/40 R18],7,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C067,U[225/40 R19],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C068,U[225/45 R17],5,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C069,U[225/45 R18],45,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C070,U[225/45 R19],21,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C071,U[225/45 R21],5,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C072,U[225/50 R17],13,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C073,U[225/50 R18],64,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C074,U[225/55 R17],68,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C075,U[225/55 R18],102,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C076,U[225/55 R19],36,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C077,U[225/60 R16],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C078,U[225/60 R17],9,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C079,U[225/60 R18],147,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C080,U[225/65 R17],16,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C081,U[235/35 R19],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C082,U[235/40 R19],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C083,U[235/45 R18],29,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C084,U[235/45 R19],55,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C085,U[235/45 R20],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C086,U[235/45 R21],40,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C087,U[235/50 R18],58,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C088,U[235/50 R19],153,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C089,U[235/50 R20],111,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C090,U[235/55 R18],87,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C091,U[235/55 R19],155,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C092,U[235/55 R20],12,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C093,U[235/60 R18],81,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C094,U[245/35 R20],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C095,U[245/40 R19],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C096,U[245/40 R20],21,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C097,U[245/45 R18],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C098,U[245/45 R19],219,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C099,U[245/45 R20],100,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C100,U[245/45 R21],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C101,U[245/50 R18],30,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C102,U[245/50 R19],40,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C103,U[245/50 R20],37,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C104,U[245/55 R19],30,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C105,U[245/60 R18],9,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C106,U[255/35 R20],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C107,U[255/35 R21],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C108,U[255/40 R20],5,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C109,U[255/40 R21],16,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C110,U[255/45 R19],37,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C111,U[255/45 R20],72,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C112,U[255/45 R21],31,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C113,U[255/45 R22],15,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C114,U[255/50 R19],14,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C115,U[255/50 R20],103,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C116,U[255/50 R21],5,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C117,U[255/55 R18],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C118,U[255/55 R19],60,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C119,U[255/55 R20],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C120,U[255/60 R19],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C121,U[265/35 R20],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C122,U[265/35 R21],6,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C123,U[265/35 R22],2,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C124,U[265/40 R20],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C125,U[265/40 R21],30,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C126,U[265/40 R22],16,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C127,U[265/40 R23],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C128,U[265/45 R20],14,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C129,U[265/45 R21],69,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C130,U[265/50 R20],4,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C131,U[265/55 R19],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C132,U[275/35 R21],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C133,U[275/35 R22],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C134,U[275/35 R23],1,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C135,U[275/40 R21],3,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C136,U[275/40 R22],16,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C137,U[275/45 R21],14,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C138,U[275/60 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C001,U[145/60 R13],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C002,U[145/70 R12],110,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C003,U[145/80 R13],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C004,U[155/50 R14],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C005,U[155/65 R13],60,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C006,U[155/65 R14],19,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C007,U[155/70 R13],30,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C008,U[165/50 R15],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C009,U[165/55 R12],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C010,U[165/55 R15],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C011,U[165/60 R14],18,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C012,U[165/65 R13],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C013,U[165/65 R14],106,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C014,U[165/65 R15],101,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C015,U[165/70 R14],64,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C016,U[175/55 R15],9,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C017,U[175/55 R16],38,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C018,U[175/60 R13],11,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C019,U[175/60 R14],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C020,U[175/60 R15],104,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C021,U[175/60 R19],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C022,U[175/65 R13],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C023,U[175/65 R14],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C024,U[175/65 R15],8,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C025,U[175/70 R14],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C026,U[185/55 R15],30,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C027,U[185/55 R16],24,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C028,U[185/60 R15],34,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C029,U[185/65 R15],69,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C030,U[195 R 15C],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C031,U[195 R15C],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C032,U[195/45 R17],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C033,U[195/50 R15],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C034,U[195/50 R16],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C035,U[195/50 R18],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C036,U[195/55 R16],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C037,U[195/60 R15],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C038,U[195/60 R16],40,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C039,U[195/65 R15],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C040,U[195/65 R16],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C041,U[195/70 R15LT],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C042,U[195/70 R15],13,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C043,U[205/45 R17],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C044,U[205/50 R16],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C045,U[205/50 R17],100,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C046,U[205/55 R16],83,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C047,U[205/55 R17],29,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C048,U[205/60 R16],220,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C049,U[205/65 R15],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C050,U[205/65 R16],16,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C051,U[205/70 R15],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C052,U[205/80 R16],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C053,U[215/45 R18],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C054,U[215/45 R20],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C055,U[215/50 R16],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C056,U[215/50 R17],149,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C057,U[215/50 R18],91,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C058,U[215/55 R16],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C059,U[215/55 R17],319,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C060,U[215/55 R18],104,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C061,U[215/60 R16],43,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C062,U[215/60 R17],120,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C063,U[215/65 R16],29,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C064,U[215/65 R17],14,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C065,U[215/70 R16],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C066,U[225/40 R18],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C067,U[225/40 R19],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C068,U[225/45 R17],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C069,U[225/45 R18],45,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C070,U[225/45 R19],11,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C071,U[225/45 R21],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C072,U[225/50 R17],13,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C073,U[225/50 R18],54,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C074,U[225/55 R17],68,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C075,U[225/55 R18],102,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C076,U[225/55 R19],28,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C077,U[225/60 R16],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C078,U[225/60 R17],9,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C079,U[225/60 R18],147,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C080,U[225/65 R17],16,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C081,U[235/40 R19],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C082,U[235/45 R18],29,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C083,U[235/45 R19],60,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C084,U[235/45 R20],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C085,U[235/50 R18],60,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C086,U[235/50 R19],121,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C087,U[235/50 R20],19,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C088,U[235/55 R18],87,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C089,U[235/55 R19],135,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C090,U[235/60 R18],70,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C091,U[245/40 R19],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C092,U[245/40 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C093,U[245/45 R18],10,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C094,U[245/45 R19],204,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C095,U[245/45 R20],77,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C096,U[245/50 R18],30,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C097,U[245/50 R19],40,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C098,U[245/50 R20],37,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C099,U[245/55 R19],30,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C100,U[245/60 R18],9,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C101,U[255/40 R19],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C102,U[255/40 R20],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C103,U[255/40 R21],28,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C104,U[255/45 R18],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C105,U[255/45 R19],63,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C106,U[255/45 R20],129,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C107,U[255/45 R21],28,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C108,U[255/45 R22],10,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C109,U[255/50 R19],38,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C110,U[255/50 R20],98,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C111,U[255/50 R21],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C112,U[255/55 R18],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C113,U[255/55 R19],60,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C114,U[255/55 R20],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C115,U[255/60 R18],9,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C116,U[255/60 R19],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C117,U[265/35 R19],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C118,U[265/35 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C119,U[265/40 R19],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C120,U[265/40 R20],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C121,U[265/40 R21],42,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C122,U[265/40 R22],15,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C123,U[265/40 R23],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C124,U[265/45 R19],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C125,U[265/45 R20],47,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C126,U[265/45 R21],62,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C127,U[265/50 R20],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C128,U[265/55 R19],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C129,U[275/35 R20],14,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C130,U[275/35 R21],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C131,U[275/35 R22],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C132,U[275/40 R19],11,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C133,U[275/40 R20],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C134,U[275/40 R21],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C135,U[275/40 R22],9,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C136,U[275/45 R19],8,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C137,U[275/45 R20],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C138,U[275/45 R21],14,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C139,U[275/50 R20],10,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C140,U[275/60 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C141,U[285/35 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C142,U[285/35 R21],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C143,U[285/40 R19],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C144,U[285/40 R20],11,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C145,U[285/40 R21],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C146,U[285/40 R22],5,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C147,U[285/45 R20],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C148,U[285/45 R21],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C149,U[295/30 R21],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C150,U[295/35 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C151,U[295/35 R22],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C152,U[295/40 R20],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C153,U[295/40 R21],3,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C154,U[305/30 R20],4,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C155,U[305/30 R21],6,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C156,U[305/30 R22],2,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C157,U[305/35 R21],11,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C158,U[315/30 R23],1,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C159,U[315/35 R22],7,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C160,U[325/30 R21],1,False
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C001,O[全尺寸],2,False
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C002,O[非全尺寸],120,True
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C003,S[全尺寸],30,True
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C004,S[非全尺寸],248,True
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C005,U[仅补胎工具],172,False
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C006,U[全尺寸],6,False
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C007,U[非全尺寸],30,False
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C008,不配备,4011,True
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C001,"S[碳纤维,铝合金]",1,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C002,"S[钢,铝合金 (500元)]",3,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C003,S[钢];O[铝合金 (1000元)],7,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C004,S[钢];O[铝合金 (1600元)],2,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C005,S[钢];O[铝合金],76,True
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C006,S[铝合金];O[碳纤维],5,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C007,S[铝合金];O[钢],3,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C008,U[钢],451,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C009,U[钢铝合金 (1600元)],3,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C010,U[钢铝合金(¥2000)],4,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C011,U[钢铝合金],9,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C012,U[铝 合金],2,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C013,U[铝合金],3751,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C014,不配备,9,False
+v098,790024ff22d25bb800682201efbffe45ff86ccd3d357c152963931ed7167f740,上坡辅助(HAC),C001,不配备,450,True
+v098,790024ff22d25bb800682201efbffe45ff86ccd3d357c152963931ed7167f740,上坡辅助(HAC),C002,标配,4262,True
+v098,790024ff22d25bb800682201efbffe45ff86ccd3d357c152963931ed7167f740,上坡辅助(HAC),C003,选装,11,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C001,"O[全速自适应巡航,定速巡航,自适应巡航]",7,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C002,O[全速自适应巡航],2,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C003,"O[定速巡航,自适应巡航]",6,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C004,O[定速巡航],5,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C005,O[自适应巡航],4,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C006,"S[全速自适应巡航,定速巡航,定速巡航图示,自适应巡航]",1,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C007,"S[全速自适应巡航,定速巡航,自适应巡航]",1757,True
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C008,"S[全速自适应巡航,定速巡航]",2,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C009,"S[定速巡航,自适应巡航]",109,True
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C010,"S[定速巡航,自适应巡航];O[全速自适应巡航]",12,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C011,S[定速巡航],903,True
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C012,"S[定速巡航];O[全速自适应巡航,自适应巡航]",105,True
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C013,S[定速巡航];O[全速自适应巡航],6,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C014,S[定速巡航];O[自适应巡航],43,True
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C015,"S[定速巡航|图示];O[全速自适应巡航,自适应巡航]",2,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C016,S[定速巡航图示],2,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C017,U[全速自适应巡航],264,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C018,U[定速巡航],228,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C019,U[自适应巡航],12,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C020,不配备,1274,True
+v100,26eda46f5bbbdd8a15a11f234d102a4c201c1f6f4f87fffc665dcbaef5a7def3,自动变道辅助,C001,不配备,3073,True
+v100,26eda46f5bbbdd8a15a11f234d102a4c201c1f6f4f87fffc665dcbaef5a7def3,自动变道辅助,C002,标配,1086,True
+v100,26eda46f5bbbdd8a15a11f234d102a4c201c1f6f4f87fffc665dcbaef5a7def3,自动变道辅助,C003,选装,155,True
+v101,5cc989eb938d8d4e2de720c4a6ca88414f0cf580cdfdae5de57de9f123963647,自动泊车入位,C001,不配备,2946,True
+v101,5cc989eb938d8d4e2de720c4a6ca88414f0cf580cdfdae5de57de9f123963647,自动泊车入位,C002,标配,1491,True
+v101,5cc989eb938d8d4e2de720c4a6ca88414f0cf580cdfdae5de57de9f123963647,自动泊车入位,C003,选装,295,True
+v102,2d4e18cbc1e0868b4910107a7f0aded1c317baf5e289c209b4d6bc8cbb92b1a4,自动驻车(AUTOHOLD),C001,不配备,1151,True
+v102,2d4e18cbc1e0868b4910107a7f0aded1c317baf5e289c209b4d6bc8cbb92b1a4,自动驻车(AUTOHOLD),C002,标配,3578,True
+v102,2d4e18cbc1e0868b4910107a7f0aded1c317baf5e289c209b4d6bc8cbb92b1a4,自动驻车(AUTOHOLD),C003,选装,11,False
+v103,af5ce1220d97402cd1f55d515b7a769ec726558fda79aa464b19bf0369cc21c8,陡坡缓降(HDC),C001,不配备,2826,True
+v103,af5ce1220d97402cd1f55d515b7a769ec726558fda79aa464b19bf0369cc21c8,陡坡缓降(HDC),C002,标配,1896,True
+v103,af5ce1220d97402cd1f55d515b7a769ec726558fda79aa464b19bf0369cc21c8,陡坡缓降(HDC),C003,选装,12,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C001,"O[前部,后部]",13,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C002,O[后部],7,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C003,O[后驻车雷达],2,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C004,"S[前部,后部]",1966,True
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C005,"S[前驻车雷达,后驻车雷达]",214,True
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C006,S[后部],1648,True
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C007,S[后部];O[前部],106,True
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C008,S[后驻车雷达],297,True
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C009,S[后驻车雷达];O[前驻车雷达],31,True
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C010,不配备,315,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C001,"O[个性化,标准/舒适,经济,运动]",3,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C002,"O[经济,运动]",1,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C003,"S[个性化,标准/舒适,经济,越野,运动,雪地]",80,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C004,"S[个性化,标准/舒适,经济,越野,运动]",19,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C005,"S[个性化,标准/舒适,经济,运动,雪地]",277,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C006,"S[个性化,标准/舒适,经济,运动]",502,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C007,"S[个性化,标准/舒适,经济]",10,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C008,"S[个性化,标准/舒适,运动,雪地]",21,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C009,"S[个性化,标准/舒适,运动]",23,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C010,"S[个性化,经济,运动]",18,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C011,"S[个性化,越野,雪地]",8,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C012,"S[个性化,运动,雪地]",2,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C013,"S[个性化,雪地]",2,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C014,S[个性化],3,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C015,"S[标准/舒适,经济,自定义/个性化,运动,雪地]",7,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C016,"S[标准/舒适,经济,越野,运动,雪地]",10,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C017,"S[标准/舒适,经济,越野,运动]",15,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C018,"S[标准/舒适,经济,越野]",3,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C019,"S[标准/舒适,经济,运动,雪地]",272,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C020,"S[标准/舒适,经济,运动]",1364,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C021,"S[标准/舒适,经济,雪地]",1,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C022,"S[标准/舒适,经济,雪地];O[个性化,运动]",2,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C023,"S[标准/舒适,经济,雪地];O[运动]",3,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C024,"S[标准/舒适,经济]",190,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C025,"S[标准/舒适,经济];O[运动]",1,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C026,"S[标准/舒适,越野,运动,雪地]",2,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C027,"S[标准/舒适,越野,运动]",9,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C028,"S[标准/舒适,运动,雪地]",29,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C029,"S[标准/舒适,运动]",215,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C030,"S[标准/舒适,雪地]",15,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C031,S[标准/舒适],31,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C032,"S[经济,越野,雪地]",4,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C033,"S[经济,运动,雪地]",54,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C034,"S[经济,运动]",501,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C035,"S[经济,雪地]",36,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C036,S[经济],143,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C037,S[越野],14,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C038,S[运动],83,True
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C039,U[标准/舒适],1,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C040,U[经济],10,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C041,U[运动],7,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C042,不配备,446,True
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C064,"所列子项均不配备[倒车车侧预警,车道偏离预警];其他子项未注明",145,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C065,所列子项均不配备[车道偏离预警];其他子项未注明,45,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C066,"所列子项均不配备[DOW开门预警,倒车车侧预警,前方碰撞预警,后方碰撞预警,车道偏离预警];其他子项未注明",24,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C067,"所列子项均不配备[倒车车侧预警,前方碰撞预警,车道偏离预警];其他子项未注明",36,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C068,"所列子项均不配备[DOW开门预警,倒车车侧预警,车道偏离预警];其他子项未注明",12,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C069,"所列子项均不配备[DOW开门预警,倒车车侧预警,前方碰撞预警,车道偏离预警];其他子项未注明",11,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C026,"所列子项均不配备[加热,多功能控制,记忆];其他子项未注明",51,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C016,"S[多屏((0,7]＋(0,7]＋(0,7])]",5,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C017,"S[多屏((0,7]＋(10,12.3])]",7,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C010,"S[前后移动,靠背角度,高低调节];O[高低调节]",1,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C008,"所列子项均不配备[前排,后排];其他子项未注明",104,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C009,所列子项均不配备[后排];其他子项未注明,1,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C012,"S[前后移动,靠背角度,高低调节];O[高低调节]",1,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C008,S[分割比例放倒];O[分割比例放倒],13,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C017,"所列子项均不配备[主驾驶位,副驾驶位];其他子项未注明",257,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C018,所列子项均不配备[副驾驶位];其他子项未注明,4,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C026,"所列子项均不配备[加热,按摩,通风];其他子项未注明",292,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C035,S[5–8];O[5–8],27,True
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C036,S[9–12];O[9–12],17,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C037,S[1–4];O[1–4],8,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C038,"S[5–8];O[13–16,5–8]",1,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C039,S[21及以上];O[21及以上],6,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C040,S[原文数量范围:12以上],14,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C041,S[原文数量范围:4–5],46,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C042,S[原文数量范围:8–9],6,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C020,"S[多屏((10,12.3]＋(0,10])]",18,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C021,"S[(15,17]];O[(15,17]]",1,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C022,"S[(10,12.3]];O[(10,12.3]]",4,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C049,标配（具体取值未注明）,16,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C050,选装（具体取值未注明）,1,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C079,标配（具体取值未注明）,10,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C014,标配（具体取值未注明）,5,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C074,"所列子项均不配备[外后视镜倒车自动下翻,外后视镜加热,外后视镜电动折叠,外后视镜电动调节,外后视镜自动防眩目,外后视镜记忆,外后视镜锁车自动折叠];其他子项未注明",3,False
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C006,"所列子项均不配备[前排,后排];其他子项未注明",7,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C011,标配（具体取值未注明）,13,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C012,选装（具体取值未注明）,1,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C017,标配（具体取值未注明）,39,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C018,选装（具体取值未注明）,1,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C012,"所列子项均不配备[前排侧气囊,后排侧气囊];其他子项未注明",270,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C013,所列子项均不配备[后排侧气囊];其他子项未注明,8,False
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C007,标配（具体取值未注明）,11,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C011,"所列子项均不配备[前驻车雷达,后驻车雷达];其他子项未注明",30,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C012,所列子项均不配备[前驻车雷达];其他子项未注明,7,False
+v001,f0e2c15d4e8b5aa144700634009e318296144135434e821ca7994dde4527adca,主动刹车,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,37,False
+v002,16f7b93e2491e6fa7fff4102db7be4d4d21be2b39b899efe8c843408f2283b13,主动安全预警系统,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,213,False
+v003,59afb0e9d9029c00f2f11fc31493dd5ef3cc58ab037cce9cb2a8df192104edc5,并线辅助,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,20,False
+v004,4cddf1f5cd88039b0541b003d5d3532b6fc4ec2cb97a51d0cf2660810ba6d34b,疲劳驾驶提示,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,31,False
+v005,63f2a42356aa4499e7fbeaf896f9f567b2132dcc2ff1ec25de8e4f006d3119c7,车道保持辅助系统,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,23,False
+v006,b4c4aebaf7052a31a716cc1171158ef4937eb92e64805894c5d3b311e9a68c57,车道居中保持,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,387,False
+v007,217e93958fcef6873f3138a7ab4f7c31bca738e92c24630d09d08a1fbf12386d,道路交通标识识别,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,78,False
+v008,08bee866b6e198bb196d9ce19647e47121d3fef714299f8df405338527692e54,方向盘功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,225,False
+v009,0e5cdb620453e0e38d940150b4438bc7d63e293ff960e8c79c9c22ee2220f444,方向盘材质,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,29,False
+v010,d9e0eb18fa63ae79a9973c4765b9aa33080912808cd555e031cc9fb035c5b185,方向盘电动调节,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,20,False
+v011,5a04440c2384116e00263f2aab2b1af9544dacc6468f32d364eab50caf03cad1,方向盘调节,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,120,False
+v012,77de53b101f7cc4915df64e4061146a4ba4cb1d9dfacfdc51ec093094d96c1b4,液晶仪表尺寸(英寸),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,233,False
+v013,cdfa0c77c64e53358d035c6fef38f22a39a1f0fad13e9ec8f010c3092b144672,主动闭合式进气格栅,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,50,False
+v014,bd99574f42169dbb681885e7201c8e8224e8a4cc29d40a01939c876f35dc9204,天窗类型,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,125,False
+v015,e0eaeaa54100e568032f6406ced8d2ce32dfa58af8782459f0e4af10325daced,无框设计车门,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,62,False
+v016,fa3eadbb36eb5af81073ee8adc1dbdc73f88c99e21e6e2c0945326451485f4ac,智能调光天幕,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,432,False
+v017,47756df9724a02088cb4433eee66b83648017ca774079cc1329ef6cbe58db849,电动扰流板,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,54,False
+v018,15f9397d60c8dfdad5bb77abed757a2aa929cfa821b13bcefd62bfaa29b3419a,车顶行李架,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,71,False
+v019,4718d0620386b4f44f2f7d243af5b5e75441b9427fbfdbbb3d16434c8a8fd5bc,主驾座椅整体调节,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,92,False
+v020,20c0612ca6db70196b230bdaa8dd9d648af0e4c816b19061a411e505786361d2,前/后扶手,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,147,False
+v021,6f2b49f8fa9312e958aff41e66d2edf937610eec1b326b1853857786ac391656,副驾座椅整体调节,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,110,False
+v022,b2256b02091ed12382f048587a0b99d67964f431325bb7b74d74369d37c5b9ed,后排座椅放倒比例,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,24,False
+v023,a88a4b377a2b85b0defaa41d79cb901957c9b08020ea8bcc74ee1e8b24f01bc6,后排杯架,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,42,False
+v024,68fbca1aaad0a1f7ec8438063f3b067a41b046318fcd92d70ca676eabd0d6c1d,座椅材质,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,101,False
+v025,80d74fa5122324727ad8e90612e1ba8f0ae12e98e6bf1e5d82299af134724e21,座椅电动调节,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,140,False
+v026,22b0933dfa290938cf79e161a153cf391df7aadb5bc3941851a3f3e02a9f6929,第二排座椅功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,354,False
+v027,ef6ac108498c8c57287472f0c0e9334dfb1d3fbae4154ea551a732e2eaaebc18,第二排座椅局部调节,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,286,False
+v028,eacc6cc4fc98f0240daa850224a9d8ab14a4f536204b53336eced8ec67a6f322,老板键,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,33,False
+v029,109609612ecb7e6d3e3d9aefffb22d4ea0a11c1c75d170562662dde8e19ccdf0,运动风格座椅,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,55,False
+v030,afb0d14360d1b851de36b722cc9fb963aac68bc4a96ee0919a745ccc88db891f,USB/Type-C接口数量,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,272,False
+v031,74e55386566a2f81cd6f5434f813f2740ad6d47cd54698d7a401a6652a10fb94,后排液晶屏,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,138,False
+v032,0d0dedf3f7743e02693cd79a13f4014f5cd13b8162f6b030e39295bbd0316edc,扬声器数量(个),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,85,False
+v033,b9f6619fe237417346784d7cb0f16ce8dbb93804bbf4eb363ea63baecd62c0cb,音响品牌,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,286,False
+v034,e0c1cd78276f34efeedbb126ace3055b8240408fad5a8a586c0a8c4b6268db96,4G/5G网络,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,241,False
+v035,f53ec04f08808b1741547f6c39b9394f4bde6914d080476432ef425e8754618d,OTA升级,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,104,False
+v036,8511e593138fdd5cb56bcd3eaf1e9f8eebdb42926fe6dc688be97dddf9e6084b,Wi-Fi热点,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,356,False
+v037,7de040033ebac931630b579e75636fa915cc76d7730b2b5fac0c4d9a7899a1aa,中控屏尺寸(英寸),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,96,False
+v038,43e0c150ecd9a435aa04d0f0fb8f8c4b5d5ab1c2a5a4d646a70b442f37e005c6,卫星导航系统,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,50,False
+v039,ea71c56222fe7a8ef78b2516e57d95d06b39d68dcfbe7e04c15d44da16b06a33,手势控制功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,52,False
+v040,e3815ecf06a71dae4ed2a0427edf26c59e75b610fae7832d82d99703f30e3a03,手机互联映射,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,202,False
+v041,8801a64acae80d4a27dd5f0420578615bc5ccece9060b28aed980b8420d5bc9b,蓝牙/车载电话,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,51,False
+v042,766d07ecffd6136e92f2205021c422e4695314928748102248bb246565863175,语音识别控制系统,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,237,False
+v043,6ed05ff609c3abd42829a7268168d4eb479a507910b4d07016bd35d3fa1e660e,车联网,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,58,False
+v044,02636eb85a636f3841fa678d42c65ed79cb3a33f6d9b0bbad5bec836f42365f8,手机App远程控制,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,474,False
+v045,358bf6445066c3586a2cf0ad9c9827be4f45757cd364e7d1f174fe657f342563,高精度地图,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,71,False
+v046,06f113b1601180bccc6919c9eed7b3e77db8c2997df0fc1af67db7de53c43be3,前大灯雨雾模式,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,47,False
+v047,97789693295fc20c7ad03386b0d19c72c006aa5254337111334b84b7ac12cea8,前雾灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,57,False
+v048,3c55bf9c92ef069c21cd7e0dad75959f977f5ff04174aafec5332bedbc710897,大灯延时关闭,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,49,False
+v049,e5b3d0921589f3c6811038f088301787b5ea0b46794504a0cda19cee07bc4b5a,大灯随动转向(AFS),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,57,False
+v050,3819d37827224add9f6128b6faa247adc586b93a8922b868dab7dc6314a5aa86,日间行车灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,76,False
+v051,6e8e84328f1681715392e7f694b231ca1c09e03f71189c1757c8894911724d99,灯光特色功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,159,False
+v052,1dcb1ff08e2cad6c952277a0e6256629cdd1dd26eae1105a030adbe64064a91f,自动大灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,49,False
+v053,3f8df0c4dbb1d98c4f23d0784fbaa7a79323e92a68c2c8bf1c70deeac8535083,自适应远近光,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,30,False
+v054,9a33e51630b25c3d2dd3a0c3426a00293e4340f10434bd558afe321f421cb817,车内氛围灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,38,False
+v055,2170119040c7e5a2ac1c36f19be9dbb88a8ef4dbd2073e3a118b15b7f24b2a29,转向辅助灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,67,False
+v056,348acbbd14c389b42696b11bd1043c3299982d2caf6af2bf063b1e9f522c72fb,近光灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,18,False
+v057,37b1fbe969c5b6c3dfc12940e4f40132451227927f71a8206e8ce8d296512be7,远光灯,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,20,False
+v058,7c7cee55c66126f01268eb2725b9e6b30ab2132e59326ab0cad6191b12f5c39e,内后视镜功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,56,False
+v059,8a6a2919007550e685162c213c3d5ed3ec41d536e21a3783cf24d03a78f3e695,后雨刷,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,40,False
+v060,189246b700891314557f890e5607ee8b9a12f3c91717cfb7a402ccaaa08bc872,外后视镜功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,454,False
+v061,907a22c9299f7cc9a9840de3d7dd1bbbea426be34f565d5bf8759c4840763962,多层隔音玻璃,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,78,False
+v062,9175c2f846ae4383f26521ecff4fc2307ededfebe9a602335f9201ad05a11de7,电动车窗,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,141,False
+v063,683f109c815be71af78ce3abbc746db1ec74556e013dee20efffba631b61f4d3,车内化妆镜,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,194,False
+v064,5aee0cb785d96cb0e923edc34844e500fb6f444796950ac5d0621a8dfc5b7b37,车窗一键升降,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,61,False
+v065,5f6887a09fa0d6efc3b3c04b8f5e3b530aa3e10b34f4765a3e6323d88b7af30c,车窗防夹手功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,51,False
+v066,9e216e33f89caf1f1055306a3fa6c3922acee2ac775eeb0a68bc29bfb56bf465,雨量感应式雨刷,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,35,False
+v067,f131eb56843354b1b83109f792cc401196ea4f26c7e1a403e2e26c059a7238fa,后排出风口,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,56,False
+v068,748efe1ea3c515064dccc3503529e31facd0a69b92d9175356b61ff8300c692c,后排独立空调,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,43,False
+v069,9ea2fd659af5127607bf6399fe81e08684b965b584f54056c7f08ff0a93776e3,温度分区控制,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,184,False
+v070,f010537dfbf096205a3fd38ba80e5032c30b062b978717fe4bbb9fc83a7e96c2,空调控制方式,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,22,False
+v071,5142f56a4385a3d1394db773bcbf7476675267a8ccc0eae59cf422f411119b82,负离子发生器,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,54,False
+v072,71e597991862f0df6981ee7c515bd812e65241706062e624b5c4d996167c549a,车内PM2.5过滤装置,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,41,False
+v073,14fbce5ca2b0fd1e9604130937dbfea365943dfd859e534817ca708acb3a4b4f,车内香氛装置,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,51,False
+v074,90b4450b13da69949bc7b1b97214b1a3fedc5b51702fb974970a98ca888e584c,车载冰箱,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,49,False
+v075,2337a14e11f2b43dc396b5132e2e940310dfccc6ab2b98bf05a90ba9078b7115,车载空气净化器,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,36,False
+v076,5f261b44020623b40f3f3a6e449d5ea9f043ee043b90e1b7cf10835218c73be7,主动降噪,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,53,False
+v077,629386a1a7c1322cdc0e1672998c8bf009afb415fe21f45703be97a5eb1c1ab5,内置行车记录仪,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,55,False
+v078,5ca0a377c5e01621167bc76c3d7db457dc37faa7764ac4b1d2c12303c38fb7fe,感应式后尾门,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,66,False
+v079,204e6d6094a173a8f107df21fd0f04a06a8ef5a2a53638dbe44c44f484dce646,手机无线充电,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,64,False
+v080,c9f54b2076142d7ada427059762406f5ec9ca48f78386b1751a2efd9a4ab1ead,抬头显示系统(HUD),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,53,False
+v081,d2be58444a3f6640901a1492bb5f9c19e598ae603d9a6a6f336daec9cdaf16a1,无钥匙启动,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,53,False
+v082,d458a588742dd4cb5e46cdec0652483a8f04fec78e3ffccb7a566c4679bb2da5,无钥匙进入,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,175,False
+v083,6866f2461c4847a6454820ffe77fdd30927c3ddff937906ae6db32c3f3fc1c5e,电动后尾门,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,72,False
+v084,5ec125dfdda8078fe72182c94e8de5cf64c2dc5330e52a45c308d05c1bbb5a9e,电动后尾门位置记忆,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,83,False
+v085,8f7cb4e2c3778a86c57d282e61fb6e63f5b3f981380ff4a9ac0ca29c66a89141,电动吸合门,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,71,False
+v086,819170c4169b1228904d749bd60cb2d6b78ca30a76bd4704ab0df5a1ebd46fbb,行李舱12V电源接口,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,52,False
+v087,efc3896a2fbfb306edfaf4cb0c21c1ed89303b013b77931b3f402af795e8131b,车辆召唤功能,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,63,False
+v088,becc1319a32f3fef9186d47dc43a62ecaa56fc1bdb27d491692e83386d0877ed,远程启动,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,104,False
+v089,ba62d837df0db056959843d7cfb1d920df9dac86d786a62d256342600606e4ca,遥控钥匙类型,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,225,False
+v090,e1ebe1624979cd71606eee84f5aeea70af84fde5e2d234c56bcb4758acff0514,侧安全气囊,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,109,False
+v091,c9cb43f4e954fd00727b5883b79ac84f6b90ac988b9249068a764af774eff788,侧安全气帘,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,130,False
+v092,3d59cb4b89f00e6b43e87017b8c4d81caba43bbbb203bffa382980cb73ac1f93,安全轮胎,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,86,False
+v093,a2fc18f7357695ecdcc3c0232494ec8791213b8fdecbcd439d906e3e0fd7ce17,胎压监测系统,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,49,False
+v094,50c28adbc3f40a317393c14e52c312afb3a0710b524dd0dbc5539130af1159e7,前轮胎规格尺寸,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,64,False
+v095,b3d9a7275e4719eeade9eaab01a9f74b5af2b1e80f23de035fc13d799fbbde0c,后轮胎规格尺寸,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,61,False
+v096,097a73926d23697a527fa0fbc138536958192e6cfbe43ee0d9676c5c79262226,备胎规格,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,169,False
+v097,96818f1a365b7055bf638245371058f8e80a69ef3766f0eb1d6667094946a2f5,轮圈材质,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,462,False
+v098,790024ff22d25bb800682201efbffe45ff86ccd3d357c152963931ed7167f740,上坡辅助(HAC),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,65,False
+v099,115f27352515d5e5f9cd991852f7a9137926b59aa473ddc3be4047a88f8a359a,巡航系统,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,44,False
+v100,26eda46f5bbbdd8a15a11f234d102a4c201c1f6f4f87fffc665dcbaef5a7def3,自动变道辅助,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,474,False
+v101,5cc989eb938d8d4e2de720c4a6ca88414f0cf580cdfdae5de57de9f123963647,自动泊车入位,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,56,False
+v102,2d4e18cbc1e0868b4910107a7f0aded1c317baf5e289c209b4d6bc8cbb92b1a4,自动驻车(AUTOHOLD),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,48,False
+v103,af5ce1220d97402cd1f55d515b7a769ec726558fda79aa464b19bf0369cc21c8,陡坡缓降(HDC),C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,54,False
+v104,b2bc5c81bc4fdae5de3b729cac42b12cf3a6c3eb2891dfd089e155441e6a86fc,驻车雷达,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,152,False
+v105,461e77137013d3006464df188e7b8db12b61ffaa878448f0625098fcbe6d82bb,驾驶模式选择,C000,未配置：缺失或仍未确认的测试占位，不等于已确认不配备,351,False

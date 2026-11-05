@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-05",
+  "environment": "fresh independent venv",
+  "checks": [
+    {
+      "command": "python -m pip check",
+      "result": "No broken requirements found"
+    },
+    {
+      "command": "python run.py test",
+      "tests": 31,
+      "passed": 31
+    },
+    {
+      "command": "python run.py verify",
+      "matched_cases": 9,
+      "manifest": true
+    },
+    {
+      "command": "python run.py train --compare-release",
+      "trees": 32,
+      "exact_structure_match": true
+    },
+    {
+      "command": "python run.py evaluate",
+      "checked": 4751,
+      "scored": 4727,
+      "all_reference_counts_equal": true
+    },
+    {
+      "command": "python run.py recommend --mode paths --top 10",
+      "result": "completed"
+    }
+  ]
+}

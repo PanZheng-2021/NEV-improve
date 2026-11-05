@@ -1,0 +1,7 @@
+{
+  "model": "outputs/model_retrained.pkl",
+  "trees": 32,
+  "fingerprint": "106333d8326af5d2eb548f1611099be9a2bd8f689dcb8cc4974c10c704ff9a05",
+  "release_fingerprint": "106333d8326af5d2eb548f1611099be9a2bd8f689dcb8cc4974c10c704ff9a05",
+  "exact_structure_match": true
+}

@@ -1,0 +1,9 @@
+{
+  "experiment": "18_汽车模型实验",
+  "sources": {
+    "结果\\共享样本PS与局部证据_20261105\\model_shared_sample_ps.pkl": "6d1374e7825df1e48222e6b795be360e9562812e41c3d20fa272ab781125c31d",
+    "输入数据\\车型版本_完整模型输入表.csv": "7ee2e3ce82a77c260ebd5791a815a9d817560e9e3bc61b8ea46179ff9665bd7f",
+    "输入数据\\配置取值代号字典.csv": "0cfb3c253f9848072d87899a62b904b1e4eed31657c22bc2e67a0158054e248c"
+  },
+  "note": "No original database or review text included; runtime module names preserved for pickle compatibility."
+}
