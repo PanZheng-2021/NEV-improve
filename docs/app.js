@@ -15,7 +15,7 @@ function support(a,kind){
  const [low,high]=NEVSupport[kind],s=+((.4*a.rate+.06*Math.min(a.trees,5)+.06*Math.min(a.ess,5))*(a.imputed?.85:1)).toFixed(9);
  return s>=high?'强':s>=low?'中':'弱';
 }
-const titleFor=k=>({'3':'精简方案','5':'均衡方案','10':'综合方案',over:'扩展方案',path:Object.keys(car.plans.path?.changes||{}).length===1?'单项调整方案':'精简备选方案',auto:'按偏好搭配',manual:'自选方案'})[k];
+const titleFor=k=>({'3':'精简方案','6':'均衡方案','10':'综合方案',over:'扩展方案',path:'最少改动备选',auto:'按偏好搭配',manual:'自选方案'})[k];
 function note(s){txt('hint',s);$('hint').hidden=!s}
 const options=(id,a,v)=>{html(id,a.map(([x,s])=>'<option value="'+esc(x)+'">'+esc(s)+'</option>').join(''));if(a.some(i=>i[0]==v))$(id).value=v};
 function choose(seed){
@@ -33,7 +33,7 @@ function load(){
  $('visit').hidden=true;$('visit').removeAttribute('href');
  pending++;clearTimeout(schedule);$('app').hidden=true;$('export').disabled=true;$('specBtn').disabled=true;
  $('primary').ticket=null;$('primary').style.visibility='hidden';txt('status','正在载入车型…');const s=document.createElement('script');
- s.src='data/s'+row[6]+'.js';
+ s.src='data/s'+row[6]+'.js?v=204';
  s.onload=()=>{
   s.remove();if(mark!==token)return;
   vehicleGroup=window.CARS;car=vehicleGroup[row[0]];veh=row;
@@ -42,7 +42,7 @@ function load(){
   const url=window.NEVLinks?.[car.id];
   if(url){$('visit').href=url;$('visit').hidden=false}
   locks.clear();past=[];selected={};choice={};angle=0;openRow='';scope='all';$('type').value='all';
-  $('max').value=10;$('cap').value=20;
+  $('max').value=6;$('cap').value=20;
   txt('name',(row[4].startsWith(row[1]+' '+row[1])?row[4].slice(row[1].length+1):row[4]).replace(/ EV (\d{4}) EV 电机 /,' $1 · ').replace(' EV 电机 ',' · '));
   txt('meta',[car.body,car.seats?car.seats+' 座':'',car.launch?.replace('-',' 年 ')+' 月上市',car.reviews?car.reviews+' 条车主评价':''].filter(Boolean).join('　·　'));
   txt('price',(row[5]/1e4).toFixed(2)+' 万元');txt('count',new Set(car.options.map(a=>a.field)).size+' 项');txt('peer',car.series+' 个车系');
@@ -50,10 +50,10 @@ function load(){
   txt('desc',car.base==null?'同价位的可比车型较少，当前可查阅原车配置和图片，暂不提供评分。':'本版本的销售资料有限，方案主要参考同价位的其他车型。');
   for(const el of $('limits').children){
    const k=el.dataset.k,a=car.plans[k];
-   el.disabled=!a;el.innerHTML='<strong>'+titleFor(k).slice(0,2)+'</strong><small>最多 '+k+' 项</small><b>'+(a?a.priority.toFixed(1)+' 分':'暂无')+'</b>';
+   el.disabled=!a;el.innerHTML='<strong>'+titleFor(k).slice(0,2)+'</strong><small>'+(a?Object.keys(a.changes).length+' 项':'—')+'</small><b>'+(a?a.priority.toFixed(1)+' 分':'暂无')+'</b>';
   }
   $('currentOnly').checked=false;$('functionalOnly').checked=false;
-  $('moreOptions').open=false;setupColors();otherPlans();preset('3',false);
+  $('moreOptions').open=false;setupColors();otherPlans();preset(car.plans['6']?'6':'3',false);
  };
  s.onerror=()=>{if(mark===token)txt('status','未找到车型资料，请解压完整应用后再打开。')};document.body.append(s);
 }
@@ -157,7 +157,7 @@ function render(){
 }
 function expand(k){openRow=openRow===k?'':k;render()}
 function remember(){
- past.push({selected:{...selected},choice:{...choice},locks:[...locks],plan,active});
+ past.push({selected:{...selected},choice:{...choice},locks:[...locks],plan,active,max:$('max').value});
  if(past.length>40)past.shift();
 }
 function lock(k,on){remember();if(on){locks.add(k);delete selected[k]}else locks.delete(k);edit()}
@@ -171,12 +171,14 @@ function edit(){
 function preset(k,save=true){
  const next=car.plans[k];
  if(next&&Object.keys(next.changes).some(i=>locks.has(i))){note('这套方案包含你要保留的项目，请先取消保留或改选其他方案。');return}
- if(save)remember();pending++;plan=next||null;active=k;selected=plan?{...plan.changes}:{};choice={...selected};render();panel();
+ if(save)remember();
+ if(['3','6','10'].includes(k))$('max').value=k;
+ pending++;plan=next||null;active=k;selected=plan?{...plan.changes}:{};choice={...selected};render();panel();
 }
 function panel(){
  const n=Object.keys(selected).length;
  $('undo').disabled=!past.length;$('clear').disabled=!n;
- txt('qty',n+' 项');txt('explain',n?(active==='manual'?'已按你的选择搭配。增减项目后，整套方案自动更新。':'当前为'+titleFor(active)+'。可以换一套，也可以自己增减项目。'):'从可选项目中勾选，或选择一套推荐方案。');
+ txt('qty',n+' 项');txt('explain',n?(active==='6'?'当前为均衡方案。兼顾评分提升和改动数量，最多调整 6 项。':active==='manual'?'已按你的选择搭配。增减项目后，整套方案自动更新。':'当前为'+titleFor(active)+'。可以换一套，也可以自己增减项目。'):'从可选项目中勾选，或选择一套推荐方案。');
  for(const el of $('limits').children){const on=el.dataset.k===active&&!!plan;el.classList.toggle('on',on);el.setAttribute('aria-pressed',on)}
  if(car.base==null)txt('explain','同价位参考不足，暂不提供方案。');
  html('score',car.base==null?'<b>暂无评分</b>':plan?'<div class="between"><div><b>方案优先级</b><span class="meter">'+plan.priority.toFixed(1)+'<small> / 100</small></span></div><div class="contrast">整车评分提升<strong>'+gain(plan)+'</strong></div></div><div class="barline"><div style="width:'+plan.priority+'%"></div></div><div class="between"><span>相对支持度 · '+support(plan,'plan')+'</span><span>整车评分 '+(car.base*100).toFixed(2)+' → '+(plan.after*100).toFixed(2)+'</span></div>':'<b>'+(n?'正在更新方案评分…':'选择项目后查看整套方案得分')+'</b>');
@@ -192,6 +194,8 @@ function otherPlans(){
  let out='';
  for(const k of ['path','over']){
   const p=car.plans[k];if(!p)continue;
+  const same=q=>q&&Object.keys(q.changes).length===Object.keys(p.changes).length&&Object.keys(q.changes).every(j=>q.changes[j]===p.changes[j]);
+  if(['3','6','10'].some(key=>same(car.plans[key])))continue;
   out+='<section><div class="between"><strong>'+titleFor(k)+'</strong><b>'+p.priority.toFixed(1)+' 分</b></div><p class="sub">'+Object.entries(p.changes).map(([f,v])=>nameOf(f)+'　'+val(f,old(f))+' → '+val(f,v)).join('<br>')+'</p><button onclick="preset(\''+k+'\')">采用此方案</button></section>';
  }
  html('otherPlans',out);$('moreOptions').hidden=!out
@@ -228,7 +232,7 @@ $('guide').onclick=()=>$('help').showModal();
 $('clear').onclick=()=>{remember();selected={};choice={};edit()};
 $('undo').onclick=()=>{
  const prev=past.pop();if(!prev)return;
- pending++;selected=prev.selected;locks=new Set(prev.locks);choice=prev.choice;active=prev.active;plan=prev.plan;
+ pending++;selected=prev.selected;locks=new Set(prev.locks);choice=prev.choice;active=prev.active;plan=prev.plan;$('max').value=prev.max;
  if(!plan&&Object.keys(selected).length)edit();else{render();panel()}
 };
 $('adjust').onclick=()=>$('settings').showModal();

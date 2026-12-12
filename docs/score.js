@@ -103,7 +103,12 @@ const NEVLocal=(()=>{
   },score(request){
    const {frozen,limit,cap}=request,x=car.values.slice();
    let changes=request.changes;
-   if(request.auto){
+   // Reuse the published selection for an unchanged preset. The checks and
+   // paired scoring below still run, including for this branch.
+   const preset=request.auto&&cap===.2&&!frozen.length&&[3,6,10].includes(limit)&&car.plans?.[limit];
+   if(preset){
+    changes={...preset.changes};
+   }else if(request.auto){
     if(!search)search=NEVSearch({M,car,dict,at,base,mask:window.NEVChoices[car.id]});
     changes=search(request);
    }

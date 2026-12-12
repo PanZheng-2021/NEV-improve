@@ -11,7 +11,7 @@ def calibrate():
     result={}
     for kind,table in [('item','recommendations'),('plan','joint_plans')]:
         df=pd.read_parquet(root/'results'/(table+'.parquet'))
-        if kind=='plan': df=df[df.plan.isin(['3','5','10'])].copy()
+        if kind=='plan': df=df[df.plan.isin(['3','6','10'])].copy()
         raw=np.round((.4*df.rate+.06*df.trees.clip(upper=5)+.06*df.ess.clip(upper=5))*(1-.15*df.imputed),9)
         values,n=np.unique(raw,return_counts=True)
         below=(n.cumsum()-n)/len(df)

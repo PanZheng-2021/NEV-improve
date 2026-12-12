@@ -8,7 +8,7 @@ from fastapi import FastAPI, HTTPException
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, ConfigDict
 from functools import lru_cache
-app=FastAPI(title='NEV Improve',version='2.0',docs_url=None,redoc_url=None)
+app=FastAPI(title='NEV Improve',version='2.0.4',docs_url=None,redoc_url=None)
 d,m=load_all()
 catalogue=catalog(d)
 @lru_cache(maxsize=24)
@@ -22,7 +22,7 @@ def car(vid):
  return entry
 base='/api/v2'
 @app.get(base+'/health')
-def health():return dict(model='2.0',data='2026-12-12',vehicles=len(catalogue),fields=len(d.fs),status='ready')
+def health():return dict(application='2.0.4',model='2.0',data='2026-12-12',vehicles=len(catalogue),fields=len(d.fs),status='ready')
 @app.get(base+'/vehicles')
 def vehicles(q:str='',brand:str='',series:str='',year:int=0):
  return [dict(zip(['version_id','brand','series','year','name','price_cny','group'],a)) for a in catalogue if (not brand or a[1]==brand) and (not series or a[2]==series) and (not year or a[3]==year) and q.lower() in (a[4]+a[0]).lower()]

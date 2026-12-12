@@ -14,6 +14,17 @@ vid='supplier:690575'
 def readjs(p):
     return json.loads(p.read_text(encoding='utf8').split('=',1)[1][:-1])
 class Acceptance(unittest.TestCase):
+    def test_balanced(self):
+        from recommend import balanced_choice
+        picks=[((1,),.08),((1,2),.09),((2,3),.092),((1,2,3),.10)]
+        self.assertEqual(balanced_choice(picks),picks[2])
+        self.assertEqual(balanced_choice([((1,),9),((1,2),10)])[0],(1,))
+        for key in [vid, 'supplier:1078146']:
+            expected=car(key)['plans']['6']
+            response=client.post('/api/v2/evaluate',json=dict(version_id=key,auto=True,limit=6))
+            self.assertEqual(response.status_code,200,response.text)
+            for field in ['changes','delta','priority','relative_support']:
+                self.assertEqual(response.json()[field],expected[field])
     def test_api(self):
         base='/api/v2/'
         for url in ['health','vehicles?brand=小米','vehicles/'+vid,'recommendations/'+vid,'plans/'+vid]:
@@ -107,6 +118,10 @@ class Acceptance(unittest.TestCase):
                     self.assertFalse(r['plans'] or r['options']);counts['no_score']+=1;continue
                 peers=mids[(d.g[mids]!=d.g[i])&(d.p[mids]>=.8*d.p[i])&(d.p[mids]<=1.2*d.p[i])]
                 self.assertEqual(len(peers),r['peers'])
+                self.assertIn('6',r['plans'])
+                self.assertNotIn('5',r['plans'])
+                self.assertTrue(1<=len(r['plans']['6']['changes'])<=6)
+                self.assertLessEqual(r['plans']['6']['relative'],.2000001)
                 prev=1.
                 for a in r['options']:
                     self.assertLessEqual(a['delta'],prev+1e-10)

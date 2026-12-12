@@ -32,7 +32,7 @@
 <aside id="cart" class="card">
 <div class="between"><h2>已选方案 <span id="qty" class="num"></span></h2><div class="actions"><button id="undo" class="text">↶ 撤销</button><button id="clear" class="text">清空</button></div></div>
 <p class="sub" id="explain">已选好一套精简方案。你可以换一套，或自己增减项目。</p>
-<div id="limits"><button data-k="3"></button><button data-k="5"></button><button data-k="10"></button></div>
+<div id="limits"><button data-k="3"></button><button data-k="6"></button><button data-k="10"></button></div>
 <div id="score" aria-live="polite"></div><button id="inspect" hidden aria-haspopup="dialog">查看提升明细 <span>›</span></button><p id="hint" role="status" hidden></p>
 <div id="selected"></div>
 <div id="tools">
@@ -45,17 +45,17 @@
 <dialog id="insights" aria-labelledby="insightTitle"><div class="between"><h2 id="insightTitle">销量与口碑对比</h2><button data-close>关闭</button></div><p id="whichPlan" class="sub"></p><div id="compareBody" aria-live="polite"></div></dialog>
 <dialog id="help"><div class="between"><h2>如何制定改进方案</h2><button data-close>关闭</button></div>
 <h3>先选择要改的车型</h3><p>选择品牌、车系、年款和版本。点击车图可放大。点车图右上角的外链图标可联网查看更多图片。切换图片颜色只影响当前展示，带星号的配色来自其他版本，实际可选颜色以厂商为准。</p>
-<h3>挑选项目，或直接换一套方案</h3><p>打开车型后已为你选好精简方案。勾选项目可加入方案，点开项目名称可以查看同价位车型的采用情况。打开“显示备选值”，可直接选择不同的改法。只有一个可选值时不显示下拉框。现款升级适合当前版本，年款改进可在下一年款评审时考虑。</p>
+<h3>挑选项目，或直接换一套方案</h3><p>打开车型后默认显示均衡方案。精简、均衡、综合分别最多改 3、6、10 项，按钮显示实际项数。均衡方案先比较最多改 6 项的可行搭配，再从达到最佳搭配评分提升 90% 的方案中选择改动最少的一套。勾选项目可加入方案，点开项目名称可以查看同价位车型的采用情况。打开“显示备选值”，可直接选择不同的改法。只有一个可选值时不显示下拉框。现款升级适合当前版本，年款改进可在下一年款评审时考虑。</p>
 <h3>比较整套方案</h3><p>点击“调整方案条件”可设定数量、评分提升上限和搭配偏好。单项提升表示只改这一项时，车型评分预计提高的比例。多个改动会互相影响，整套方案会重新评分。优先级满分 100 分，综合考虑预计提升、参考依据和实施难度。分数越高，越值得优先讨论。点击“查看提升明细”，对比两组相似车型的月均销量和各方面口碑。</p>
 <h3>“相对支持度”怎么看？</h3><p>所有车型共用同一套分档标准。单个项目与全库单项比较，整套方案与全库方案比较。参考车型越充分、结果越稳定，支持度通常越高。强、中、弱分别约占 60%、30%、10%。即使相对较强，也需要核实实际需求和成本。</p>
 <p>“撤销”可退回上一步。“导出方案”将保存已选内容与评分，方便评审。</p></dialog>
 <dialog id="specs"><div class="between"><h2>原车配置</h2><button data-close>关闭</button></div><p class="sub" id="specName"></p><input id="findSpec" type="search" placeholder="搜索配置，如座椅、天窗" aria-label="搜索原车配置"><div id="all"></div></dialog>
 <dialog id="settings"><div class="between"><h2>调整方案条件</h2><button data-close>完成</button></div>
-<div class="controls"><label>调整项目上限<input id="max" type="number" min="1" max="212" value="10"></label><label>评分提升上限（%）<input id="cap" type="number" min="0.1" max="1000" step="0.1" value="20"></label></div>
-<p class="sub">上限用于自动搭配。自己选的方案超过提升上限时仍可查看评分。</p>
+<div class="controls"><label>调整项目上限<input id="max" type="number" min="1" max="212" value="6"></label><label>评分提升上限（%）<input id="cap" type="number" min="0.1" max="1000" step="0.1" value="20"></label></div>
+<p class="sub">上限用于自动搭配。设为 6 项时按均衡方案规则选择。自己选的方案超过提升上限时仍可查看评分。</p>
 <h3>保留原样的项目</h3><div id="locks"></div>
 <h3>自动搭配偏好</h3><label class="check"><input type="checkbox" id="currentOnly"> 只考虑现款升级</label><label class="check"><input type="checkbox" id="functionalOnly"> 只选择功能配置</label>
 <button id="auto" class="primary">按条件重新搭配</button>
 <p id="serviceNote" class="sub">自动搭配最多调整 10 项。修改偏好后，点击上方按钮生成新方案。</p></dialog>
 <dialog id="viewer"><div class="between"><div><strong id="bigCaption"></strong></div><button id="closeView">关闭 ×</button></div><div id="largePhoto"><button id="leftView" aria-label="上一张">‹</button><button class="retryPhoto" hidden type="button">此视角暂不可用，点击重试</button><img id="largeImg" alt="车辆大图"><button id="rightView" aria-label="下一张">›</button></div><div id="bigColors"></div></dialog>
-<script src="bounds.js"></script><script src="compare.js"></script><script src="fallback.js"></script><script src="photos.js"></script><script src="search.js"></script><script src="score.js"></script><script src="support.js"></script><script src="data/index.js"></script><script src="links.js"></script><script src="app.js"></script><script src="insights.js"></script></body></html>
+<script src="bounds.js"></script><script src="compare.js"></script><script src="fallback.js"></script><script src="photos.js"></script><script src="search.js?v=204"></script><script src="score.js?v=204"></script><script src="support.js?v=204"></script><script src="data/index.js"></script><script src="links.js"></script><script src="app.js?v=204"></script><script src="insights.js"></script></body></html>

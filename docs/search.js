@@ -93,6 +93,7 @@ function NEVSearch({M,car,dict,at,base,mask}){
   const edits=[...pool].sort(order);
   const maxGain=cap*base+1e-10;
   let previous=[{ch:[],value:0}],best=null;
+  const winners=[];
   for(let k=1;k<=limit;k++){
    const candidates=new Map();
    for(const ch of initial)if(ch.length===k)candidates.set(ch.join(','),{ch,parent:-1});
@@ -111,18 +112,27 @@ function NEVSearch({M,car,dict,at,base,mask}){
    }
    previous=ranked.sort((a,b)=>b.value-a.value).slice(0,30);
    if(previous.length&&(!best||previous[0].value>best.value))best=previous[0];
+   if(limit===6&&best&&winners.at(-1)!==best)winners.push(best);
   }
   if(!best)throw Error('上限内未找到可用组合');
-  while(best.ch.length>1){
-   let smaller=null;
-   for(let n=0;n<best.ch.length;n++){
-    const ch=best.ch.filter((_,i)=>i!==n);
-    if(!legal(ch))continue;
-    const value=gain(ch);
-    if(value>=best.value-1e-10&&value<=maxGain&&(!smaller||value>smaller.value))smaller={ch,value};
+  function prune(best){
+   while(best.ch.length>1){
+    let smaller=null;
+    for(let n=0;n<best.ch.length;n++){
+     const ch=best.ch.filter((_,i)=>i!==n);
+     if(!legal(ch))continue;
+     const value=gain(ch);
+     if(value>=best.value-1e-10&&value<=maxGain&&(!smaller||value>smaller.value))smaller={ch,value};
+    }
+    if(!smaller)break;best=smaller;
    }
-   if(!smaller)break;best=smaller;
+   return best;
   }
+  if(limit===6){
+   const plans=winners.map(prune);
+   const threshold=0.9*Math.max(...plans.map(p=>p.value));
+   best=plans.filter(p=>p.value>=threshold).sort((a,b)=>a.ch.length-b.ch.length||b.value-a.value)[0];
+  }else best=prune(best);
   return Object.fromEntries(best.ch.map(e=>[key(e),e&7]));
  }
  return run;

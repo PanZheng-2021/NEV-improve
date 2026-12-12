@@ -86,6 +86,11 @@ def prepare(d,m):
    if j<0:d.path.append((t,h,seq))
    else:stack.extend([(l,seq+[(j,v,False)]),(r,seq+[(j,v,True)])])
  return d
+def balanced_choice(candidates):
+ # Scores are absolute increments over one common baseline, not priority points.
+ threshold=.9*max(g for _,g in candidates)
+ return min(((ch,g) for ch,g in candidates if g>=threshold),key=lambda pair:(len(pair[0]),-pair[1]))
+
 class Session:
  def __init__(self,d,m,i):
   self.d=d;self.m=m;self.i=i;self.x=m['X'][i].copy()
@@ -219,7 +224,8 @@ class Session:
    previous=dict(sorted(ranked.items(),key=lambda q:-q[1])[:30])
    if previous:allp.update(previous)
   answer={}
-  for k in sorted({min(k,limit) for k in [3,5,10]}|{limit}):
+  # The first six cumulative winners are pruned individually before selection.
+  for k in sorted(set(range(1,min(6,limit)+1))|{limit}):
    sub=[(ch,g) for ch,g in allp.items() if len(ch)<=k]
    if sub:answer[str(k)]=max(sub,key=lambda entry:(entry[1],-len(entry[0])))
   if over:answer['over']=max(over.values(),key=lambda entry:entry[1])
@@ -235,7 +241,9 @@ class Session:
     if not sel:break
     at=max(sel,key=lambda k:deltas[k]);ch=subsets[at];g=deltas[at]
    answer[name]=(ch,g)
-  return answer
+  if limit>=6 and '6' in answer:
+   answer['6']=balanced_choice([answer[str(k)] for k in range(1,7) if str(k) in answer])
+  return {k:v for k,v in answer.items() if k in {'3','6','10','over','path',str(limit)}}
  def result(self):
   d=self.d;i=self.i
   response=dict(id=d.z.index[i],peers=self.n,series=self.g,reference=bool(self.m['labels'][i]<0 or not d.strict[i]),base=round(self.base,10) if self.ready else None,options=[],plans={})
