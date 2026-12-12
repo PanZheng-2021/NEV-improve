@@ -1,0 +1,33 @@
+﻿处理编号,enforcement,另一端字段
+C53,hard,V2L对外供电
+C52,hard,V2L功率档
+X062,hard,手机无线充电
+C56,hard,手机无线充电功率档
+X024,hard,主驾高低调节
+X028,hard,主驾高低调节方向
+X061,hard,液晶仪表
+X072,hard,液晶仪表样式
+X095,advisory,智驾能力级别
+C65,advisory,泊车影像覆盖
+C66,advisory,自动泊车入位
+C65,advisory,驻车雷达覆盖端数
+C66,advisory,自动代客泊车
+C65,advisory,自动代客泊车
+C66,advisory,透明影像
+C66,advisory,车外摄像头数
+C75,advisory,泊车影像覆盖
+C66,advisory,内置行车记录仪
+X012,advisory,座椅标配材质
+X009,advisory,运动风格座椅
+V16,advisory,前轮辋直径
+V29,advisory,前制动盘通风结构
+C18,advisory,防紫外线/隔热玻璃
+X113,advisory,天窗与天幕类型
+V24,advisory,LED大灯
+C09,advisory,09 前灯主要外轮廓
+V07,advisory,风阻系数
+C21,advisory,前轮辋直径
+C41,advisory,前轮辋直径
+X110,hard,外后视镜锁车自动折叠 → 外后视镜电动折叠
+X109,hard,电动后尾门位置记忆 → 电动后尾门
+C44,advisory,空气悬挂标配 → 悬架高低调节

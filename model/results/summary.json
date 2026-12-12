@@ -1,0 +1,38 @@
+{
+  "versions": 5584,
+  "training": 4497,
+  "scored": 5512,
+  "statuses": {
+    "正常推荐": 4485,
+    "仅供参考": 1027,
+    "参考不足": 72
+  },
+  "single": 149438,
+  "alternatives": 27116,
+  "fields": {
+    "count": 5512.0,
+    "mean": 27.111393323657474,
+    "std": 11.993901587292617,
+    "min": 3.0,
+    "25%": 17.0,
+    "50%": 26.0,
+    "75%": 36.0,
+    "max": 69.0
+  },
+  "visual_count": 5468,
+  "strength": {
+    "弱": 143389,
+    "中": 5880,
+    "强": 169
+  },
+  "recommendable": 188,
+  "hard_violations": 0,
+  "estimated_empty": 33,
+  "used": 204,
+  "visual_used": 21,
+  "top_overlap": 0.2748143083294463,
+  "jaccard": 0.16657601307152003,
+  "leaves": 2045,
+  "paths": 5512,
+  "excluded": 724315
+}

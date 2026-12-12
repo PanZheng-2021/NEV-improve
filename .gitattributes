@@ -1,0 +1,9 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.webp binary
+*.npz binary
+*.xlsx binary
+*.parquet binary
+

@@ -1,0 +1,18 @@
+{
+  "versions": 5584,
+  "series": 570,
+  "reviews": 198873,
+  "strict": 4543,
+  "fields": 212,
+  "levels": 494,
+  "visual": 22,
+  "pairs": 3403,
+  "grades": {
+    "A": 112,
+    "C": 62,
+    "B": 24,
+    "D": 14
+  },
+  "unknown": 20344,
+  "imputed": 10209
+}

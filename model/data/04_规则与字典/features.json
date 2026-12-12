@@ -1,0 +1,5897 @@
+[
+  {
+    "id": "C01",
+    "name": "无钥匙进入覆盖范围",
+    "values": [
+      "无",
+      "驾驶位",
+      "前排",
+      "全车"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G01",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "C01"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C02",
+    "name": "无钥匙启动",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G01",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C02"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C03",
+    "name": "车身颜色方案数",
+    "values": [
+      "0–3种",
+      "4–5种",
+      "6–7种",
+      "8–11种",
+      "12种及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4
+      ],
+      []
+    ],
+    "refs": [
+      "C03"
+    ],
+    "advisory": [],
+    "missing": 288
+  },
+  {
+    "id": "C04",
+    "name": "提供双色车身",
+    "values": [
+      "无双色方案",
+      "有双色方案"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C04"
+    ],
+    "advisory": [],
+    "missing": 109
+  },
+  {
+    "id": "C05",
+    "name": "运动外观套件",
+    "values": [
+      "无运动套件",
+      "有运动套件"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G03",
+      "G04",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C05"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C06",
+    "name": "自适应远近光",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C06"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C07",
+    "name": "主动闭合式进气格栅",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G03",
+      "G13"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C07"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C08",
+    "name": "自动大灯",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C08"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C09",
+    "name": "LED大灯",
+    "values": [
+      "无标配LED大灯",
+      "标配LED大灯"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C09"
+    ],
+    "advisory": [
+      "09 前灯主要外轮廓"
+    ],
+    "missing": 0
+  },
+  {
+    "id": "C10",
+    "name": "日间行车灯",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C10"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C11",
+    "name": "转向辅助灯",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C11"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C12",
+    "name": "大灯分区控光",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C12"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C13",
+    "name": "后雨刷",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G04",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C13"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C14",
+    "name": "电动扰流板",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G04",
+      "G10"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C14"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C15",
+    "name": "外后视镜加热",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G01",
+      "G05",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C15"
+    ],
+    "advisory": [],
+    "missing": 12
+  },
+  {
+    "id": "C16",
+    "name": "隐藏式门把手",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G05",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C16"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C17",
+    "name": "后排隐私玻璃",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G05",
+      "G07"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C17"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C18",
+    "name": "天窗与天幕类型",
+    "values": [
+      "无",
+      "小尺寸可开启天窗",
+      "分段式固定天窗",
+      "固定全景天窗或天幕",
+      "可开启全景天窗"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G05",
+      "G07",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4
+      ],
+      []
+    ],
+    "refs": [
+      "C18"
+    ],
+    "advisory": [
+      "防紫外线/隔热玻璃"
+    ],
+    "missing": 287
+  },
+  {
+    "id": "C19",
+    "name": "车顶行李架",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G05",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C19"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C20",
+    "name": "外后视镜电动调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G01",
+      "G05",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C20"
+    ],
+    "advisory": [],
+    "missing": 12
+  },
+  {
+    "id": "C21",
+    "name": "标配轮圈材质",
+    "values": [
+      "钢",
+      "铝合金"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G06",
+      "G18"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C21"
+    ],
+    "advisory": [
+      "前轮辋直径"
+    ],
+    "missing": 130
+  },
+  {
+    "id": "C22",
+    "name": "车内氛围灯档次",
+    "values": [
+      "无",
+      "单色",
+      "多色"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "C22"
+    ],
+    "advisory": [],
+    "missing": 1
+  },
+  {
+    "id": "C23",
+    "name": "方向盘多功能控制",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C23"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C24",
+    "name": "内饰颜色方案数",
+    "values": [
+      "1套",
+      "2套",
+      "3套",
+      "4套及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "C24"
+    ],
+    "advisory": [],
+    "missing": 301
+  },
+  {
+    "id": "C25",
+    "name": "后排中央扶手",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C25"
+    ],
+    "advisory": [],
+    "missing": 24
+  },
+  {
+    "id": "C26",
+    "name": "方向盘真皮包覆",
+    "values": [
+      "非真皮或未写明",
+      "明确真皮"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G10"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "C26"
+    ],
+    "advisory": [],
+    "missing": 37
+  },
+  {
+    "id": "C27",
+    "name": "后排小桌板",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C27"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C28",
+    "name": "后排座椅放倒方式",
+    "values": [
+      "无",
+      "整体放倒",
+      "比例放倒"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "C28"
+    ],
+    "advisory": [],
+    "missing": 43
+  },
+  {
+    "id": "C29",
+    "name": "舒适进出",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C29"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C30",
+    "name": "老板键",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C30"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C31",
+    "name": "第二排前后调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C31"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C32",
+    "name": "第二排独立座椅",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C32"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C33",
+    "name": "前排座椅放平",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C33"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C34",
+    "name": "后排座椅电动放倒",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C34"
+    ],
+    "advisory": [],
+    "missing": 41
+  },
+  {
+    "id": "C35",
+    "name": "第二排座椅高级调节（任一）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G09"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C35"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C36",
+    "name": "行李舱12V电源接口",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G09",
+      "G18"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C36"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C37",
+    "name": "车窗一键升降覆盖范围",
+    "values": [
+      "无",
+      "全车"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G09",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C37"
+    ],
+    "advisory": [],
+    "missing": 115
+  },
+  {
+    "id": "C38",
+    "name": "陡坡缓降",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G10",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C38"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C39",
+    "name": "标配驾驶模式数",
+    "values": [
+      "0–1种",
+      "2–3种",
+      "4种",
+      "5种及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G10",
+      "G13"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "C39"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C41",
+    "name": "后制动器散热结构",
+    "values": [
+      "鼓式",
+      "普通盘式",
+      "通风盘式"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G10",
+      "G20"
+    ],
+    "allowed": [
+      [],
+      [],
+      []
+    ],
+    "refs": [
+      "C41"
+    ],
+    "advisory": [
+      "前轮辋直径"
+    ],
+    "missing": 0
+  },
+  {
+    "id": "C43",
+    "name": "悬架软硬调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G10",
+      "G11",
+      "G13"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "C43"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C44",
+    "name": "空气悬挂或悬架高低调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G11"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "C44"
+    ],
+    "advisory": [
+      "空气悬挂标配 → 悬架高低调节"
+    ],
+    "missing": 18
+  },
+  {
+    "id": "C45",
+    "name": "多层隔音玻璃覆盖",
+    "values": [
+      "无",
+      "局部覆盖",
+      "覆盖前后排侧窗",
+      "全车"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G12"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "C45"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C46",
+    "name": "座舱主动降噪",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G12"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C46"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C47",
+    "name": "主流动力电池化学体系",
+    "values": [
+      "三元锂",
+      "磷酸铁锂"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G13",
+      "G14",
+      "G18",
+      "G20"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "C47"
+    ],
+    "advisory": [],
+    "missing": 166
+  },
+  {
+    "id": "C48",
+    "name": "热泵管理系统",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G13",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C48"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C49",
+    "name": "座舱热泵空调",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G13",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C49"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C50",
+    "name": "电池加热系统",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G13",
+      "G14"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "C50"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C51",
+    "name": "电池冷却技术路线",
+    "values": [
+      "风冷",
+      "液冷",
+      "直冷"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G13",
+      "G14",
+      "G20"
+    ],
+    "allowed": [
+      [],
+      [],
+      []
+    ],
+    "refs": [
+      "C51"
+    ],
+    "advisory": [],
+    "missing": 814
+  },
+  {
+    "id": "C52",
+    "name": "V2L对外供电",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G14",
+      "G18"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C52"
+    ],
+    "advisory": [],
+    "missing": 28
+  },
+  {
+    "id": "C53",
+    "name": "V2L功率档",
+    "values": [
+      "低于6kW",
+      "6kW及以上",
+      "不适用（无该功能）"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G14",
+      "G18"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [],
+      []
+    ],
+    "refs": [
+      "C53"
+    ],
+    "advisory": [],
+    "missing": 483
+  },
+  {
+    "id": "C54",
+    "name": "随车充电设备（任一）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G14",
+      "G19"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C54"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C56",
+    "name": "手机无线充电",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C56"
+    ],
+    "advisory": [],
+    "missing": 107
+  },
+  {
+    "id": "C57",
+    "name": "蓝牙钥匙",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C57"
+    ],
+    "advisory": [],
+    "missing": 2
+  },
+  {
+    "id": "C58",
+    "name": "高级语音功能包（候选）",
+    "values": [
+      "0项",
+      "1–2项",
+      "3项全"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "C58"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C59",
+    "name": "App远程空调",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G14",
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C59"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C60",
+    "name": "App充电管理",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G14",
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C60"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C61",
+    "name": "App数字钥匙",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G14",
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C61"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C62",
+    "name": "并线辅助",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C62"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C63",
+    "name": "智驾能力级别",
+    "values": [
+      "无",
+      "基础L2",
+      "高速领航",
+      "城市领航"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "C63"
+    ],
+    "advisory": [],
+    "missing": 13
+  },
+  {
+    "id": "C64",
+    "name": "主动安全预警",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C64"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C65",
+    "name": "自动泊车入位",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C65"
+    ],
+    "advisory": [
+      "泊车影像覆盖",
+      "驻车雷达覆盖端数",
+      "自动代客泊车"
+    ],
+    "missing": 0
+  },
+  {
+    "id": "C66",
+    "name": "泊车影像覆盖",
+    "values": [
+      "无",
+      "倒车影像",
+      "360°全景影像"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "C66"
+    ],
+    "advisory": [
+      "自动泊车入位",
+      "自动代客泊车",
+      "透明影像",
+      "车外摄像头数",
+      "内置行车记录仪"
+    ],
+    "missing": 214
+  },
+  {
+    "id": "C67",
+    "name": "驻车雷达覆盖端数",
+    "values": [
+      "无驻车雷达",
+      "单侧驻车雷达",
+      "前后驻车雷达"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "C67"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C68",
+    "name": "温度分区控制",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C68"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C69",
+    "name": "车载空气净化器",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C69"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C70",
+    "name": "车内PM2.5过滤装置",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C70"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C71",
+    "name": "后排出风口",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C71"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C72",
+    "name": "空气质量监测",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C72"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C73",
+    "name": "自动空调",
+    "values": [
+      "无自动空调",
+      "有自动空调"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C73"
+    ],
+    "advisory": [],
+    "missing": 1
+  },
+  {
+    "id": "C74",
+    "name": "道路救援呼叫",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G19",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C74"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C75",
+    "name": "内置行车记录仪",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C75"
+    ],
+    "advisory": [
+      "泊车影像覆盖"
+    ],
+    "missing": 0
+  },
+  {
+    "id": "C76",
+    "name": "雨量感应式雨刷",
+    "values": [
+      "无雨量感应",
+      "有雨量感应"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C76"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C77",
+    "name": "侧安全气帘",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "C77"
+    ],
+    "advisory": [],
+    "missing": 20
+  },
+  {
+    "id": "C78",
+    "name": "侧安全气囊覆盖",
+    "values": [
+      "无",
+      "前排",
+      "前排及后排"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [],
+      [],
+      []
+    ],
+    "refs": [
+      "C78"
+    ],
+    "advisory": [],
+    "missing": 113
+  },
+  {
+    "id": "C79",
+    "name": "哨兵模式",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C79"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "C80",
+    "name": "胎压监测档位",
+    "values": [
+      "无或胎压报警",
+      "胎压显示"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G20",
+      "G21"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "C80"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "V01",
+    "name": "03 辐条走向",
+    "values": [
+      "近似径向",
+      "倾斜或旋转式"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G06"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V01"
+    ],
+    "advisory": [],
+    "missing": 1315
+  },
+  {
+    "id": "V02",
+    "name": "04 辐条是否分叉",
+    "values": [
+      "单条延伸",
+      "成对或分叉"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G06"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V02"
+    ],
+    "advisory": [],
+    "missing": 1338
+  },
+  {
+    "id": "V03",
+    "name": "08 前灯上下布局",
+    "values": [
+      "上下一体",
+      "上下分体"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G03"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V03"
+    ],
+    "advisory": [],
+    "missing": 89
+  },
+  {
+    "id": "V04",
+    "name": "10 前脸下部区域布局",
+    "values": [
+      "中央单一区域",
+      "中央加两侧区域"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G03"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V04"
+    ],
+    "advisory": [],
+    "missing": 89
+  },
+  {
+    "id": "V05",
+    "name": "12 尾灯主要外轮廓",
+    "values": [
+      "横向细长",
+      "横纵折角组合",
+      "其他形态"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G04"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V05",
+      "V06"
+    ],
+    "advisory": [],
+    "missing": 91
+  },
+  {
+    "id": "V07",
+    "name": "13 车顶后缘扰流板外观",
+    "values": [
+      "无明显后缘扰流板",
+      "有明显后缘扰流板"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G04"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V07"
+    ],
+    "advisory": [
+      "风阻系数"
+    ],
+    "missing": 98
+  },
+  {
+    "id": "V08",
+    "name": "14 轮眉深色包围",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V08"
+    ],
+    "advisory": [],
+    "missing": 59
+  },
+  {
+    "id": "V09",
+    "name": "15 版本是否提供异色车顶",
+    "values": [
+      "未见提供",
+      "提供"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "V09"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "V10",
+    "name": "16 侧裙是否有独立深色件",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V10"
+    ],
+    "advisory": [],
+    "missing": 59
+  },
+  {
+    "id": "V11",
+    "name": "17 外后视镜外壳是否有独立深色件",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V11"
+    ],
+    "advisory": [],
+    "missing": 71
+  },
+  {
+    "id": "V12",
+    "name": "19 悬浮式车顶效果",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V12"
+    ],
+    "advisory": [],
+    "missing": 64
+  },
+  {
+    "id": "V13",
+    "name": "21 前脸中部造型",
+    "values": [
+      "车身同色覆盖面为主",
+      "格栅纹理为主",
+      "横向饰板为主"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G03"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V13",
+      "V14"
+    ],
+    "advisory": [],
+    "missing": 89
+  },
+  {
+    "id": "V15",
+    "name": "23 尾厢后缘导流造型",
+    "values": [
+      "无明显外凸件",
+      "有明显外凸导流件"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G04"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V15"
+    ],
+    "advisory": [],
+    "missing": 91
+  },
+  {
+    "id": "V17",
+    "name": "26 车顶后部是否溜背",
+    "values": [
+      "非溜背",
+      "溜背"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "refs": [
+      "V17"
+    ],
+    "advisory": [],
+    "missing": 64
+  },
+  {
+    "id": "V18",
+    "name": "02 主要辐条或重复图案组数",
+    "values": [
+      "4 组及以下",
+      "5 组",
+      "6 组及以上"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G06"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V18",
+      "V19"
+    ],
+    "advisory": [],
+    "missing": 1218
+  },
+  {
+    "id": "V20",
+    "name": "07 前灯贯穿形式",
+    "values": [
+      "左右分离",
+      "仅饰条相接",
+      "横贯灯罩"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G03"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V20",
+      "V21"
+    ],
+    "advisory": [],
+    "missing": 89
+  },
+  {
+    "id": "V22",
+    "name": "09 前灯主要外轮廓",
+    "values": [
+      "横向细长",
+      "纵向细长",
+      "块状",
+      "圆或椭圆",
+      "其他形态或组合"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G03"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "refs": [
+      "V22",
+      "V23",
+      "V24",
+      "V25"
+    ],
+    "advisory": [
+      "LED大灯"
+    ],
+    "missing": 89
+  },
+  {
+    "id": "V26",
+    "name": "11 尾灯贯穿形式",
+    "values": [
+      "左右分离",
+      "仅饰条相接",
+      "横贯灯罩"
+    ],
+    "visual": true,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G02",
+      "G04"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V26",
+      "V27"
+    ],
+    "advisory": [],
+    "missing": 91
+  },
+  {
+    "id": "V28",
+    "name": "20 轮面开孔程度",
+    "values": [
+      "开放",
+      "部分覆盖",
+      "高覆盖"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G06"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V28",
+      "V29"
+    ],
+    "advisory": [
+      "前制动盘通风结构"
+    ],
+    "missing": 1129
+  },
+  {
+    "id": "V30",
+    "name": "22b 后保险杠下部护板颜色",
+    "values": [
+      "深色为主",
+      "车身同色为主",
+      "浅色或银色为主"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G04"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V30",
+      "V31"
+    ],
+    "advisory": [],
+    "missing": 302
+  },
+  {
+    "id": "V32",
+    "name": "25 侧窗亮色饰条",
+    "values": [
+      "无明显亮色饰条",
+      "仅部分窗沿有",
+      "大部分窗沿有"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G05"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "refs": [
+      "V32",
+      "V33"
+    ],
+    "advisory": [],
+    "missing": 504
+  },
+  {
+    "id": "V34",
+    "name": "01＋06 轮面配色与对比",
+    "values": [
+      "深单色",
+      "浅单色",
+      "多色·线状对比",
+      "多色·块状"
+    ],
+    "visual": true,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G02",
+      "G06"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "refs": [
+      "V34",
+      "V35",
+      "V36"
+    ],
+    "advisory": [],
+    "missing": 1214
+  },
+  {
+    "id": "X001",
+    "name": "大灯延时关闭",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G01",
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X001"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X002",
+    "name": "前雾灯",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X002"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X003",
+    "name": "大灯随动转向",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G03",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X003"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X004",
+    "name": "灯语功能",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G03",
+      "G04"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X004"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X005",
+    "name": "外后视镜自动防眩目",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G01",
+      "G05",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X005"
+    ],
+    "advisory": [],
+    "missing": 12
+  },
+  {
+    "id": "X006",
+    "name": "电动或智能车门（任一）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G05",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X006"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X007",
+    "name": "方向盘加热",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X007"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X008",
+    "name": "方向盘调节档次",
+    "values": [
+      "无调节或手动上下调节",
+      "手动上下及前后调节",
+      "电动上下及前后调节"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G07",
+      "G10"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X008"
+    ],
+    "advisory": [],
+    "missing": 82
+  },
+  {
+    "id": "X009",
+    "name": "座椅标配材质",
+    "values": [
+      "仿皮",
+      "织物",
+      "真皮",
+      "皮与织物混搭",
+      "皮与翻毛混搭"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G08"
+    ],
+    "allowed": [
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        3,
+        4
+      ],
+      [],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "refs": [
+      "X009"
+    ],
+    "advisory": [
+      "运动风格座椅"
+    ],
+    "missing": 644
+  },
+  {
+    "id": "X010",
+    "name": "主动式环境氛围灯",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X010"
+    ],
+    "advisory": [],
+    "missing": 226
+  },
+  {
+    "id": "X011",
+    "name": "方向盘记忆",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X011"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X012",
+    "name": "运动风格座椅",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X012"
+    ],
+    "advisory": [
+      "座椅标配材质"
+    ],
+    "missing": 0
+  },
+  {
+    "id": "X013",
+    "name": "车载冰箱",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X013"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X014",
+    "name": "车载交流电源插座",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G18"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X014"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X015",
+    "name": "前排中央扶手",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X015"
+    ],
+    "advisory": [],
+    "missing": 24
+  },
+  {
+    "id": "X016",
+    "name": "车窗遮阳帘",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G07",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X016"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X017",
+    "name": "可旋转或移动中控屏",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X017"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X018",
+    "name": "前排头枕调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X018"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X019",
+    "name": "主驾腰部支撑",
+    "values": [
+      "无",
+      "2向",
+      "4向"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X019"
+    ],
+    "advisory": [],
+    "missing": 5
+  },
+  {
+    "id": "X020",
+    "name": "前排电动调节覆盖",
+    "values": [
+      "无",
+      "单前座",
+      "双前座",
+      "双前座＋后排"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "X020"
+    ],
+    "advisory": [],
+    "missing": 94
+  },
+  {
+    "id": "X021",
+    "name": "副驾高低调节档位",
+    "values": [
+      "无",
+      "2向或4向"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X021"
+    ],
+    "advisory": [],
+    "missing": 15
+  },
+  {
+    "id": "X022",
+    "name": "第二排靠背角度调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X022"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X023",
+    "name": "副驾腰部支撑",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X023"
+    ],
+    "advisory": [],
+    "missing": 7
+  },
+  {
+    "id": "X024",
+    "name": "主驾高低调节方向",
+    "values": [
+      "2向",
+      "4向",
+      "不适用（无该功能）"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [],
+      []
+    ],
+    "refs": [
+      "X024"
+    ],
+    "advisory": [],
+    "missing": 104
+  },
+  {
+    "id": "X025",
+    "name": "第二排座椅加热",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X025"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X026",
+    "name": "前排腿托档次",
+    "values": [
+      "无",
+      "仅副驾",
+      "主驾"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [],
+      []
+    ],
+    "refs": [
+      "X026"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X027",
+    "name": "第二排座椅通风",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X027"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X028",
+    "name": "主驾高低调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X028"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X029",
+    "name": "第二排座椅按摩",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X029"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X030",
+    "name": "主驾座垫倾角调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X030"
+    ],
+    "advisory": [],
+    "missing": 84
+  },
+  {
+    "id": "X031",
+    "name": "零重力座椅",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X031"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X032",
+    "name": "第二排腿托调节",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X032"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X033",
+    "name": "前排座椅高级调节（任一）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X033"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X034",
+    "name": "自动驻车",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G10"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X034"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X035",
+    "name": "单踏板模式",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G10",
+      "G13"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X035"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X036",
+    "name": "车身稳定类（ESP/TCS/EBA）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "D",
+    "aspects": [
+      "G10",
+      "G20"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X036"
+    ],
+    "advisory": [],
+    "missing": 33
+  },
+  {
+    "id": "X037",
+    "name": "是否采用交流异步驱动电机",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G10",
+      "G13"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X037"
+    ],
+    "advisory": [],
+    "missing": 51
+  },
+  {
+    "id": "X038",
+    "name": "电子驻车标配",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G10",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X038"
+    ],
+    "advisory": [],
+    "missing": 2
+  },
+  {
+    "id": "X039",
+    "name": "防翻滚稳定系统",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G10",
+      "G20"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X039"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X040",
+    "name": "换挡形式",
+    "values": [
+      "电子怀挡",
+      "电子挡把",
+      "电子旋钮",
+      "其他"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G10"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "refs": [
+      "X040"
+    ],
+    "advisory": [],
+    "missing": 455
+  },
+  {
+    "id": "X041",
+    "name": "上坡辅助",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G10",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X041"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X042",
+    "name": "主动后轮转向",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G10"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X042"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X043",
+    "name": "能量回收系统",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G10",
+      "G13"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X043"
+    ],
+    "advisory": [],
+    "missing": 659
+  },
+  {
+    "id": "X044",
+    "name": "语音控制功能覆盖",
+    "values": [
+      "无语音控制",
+      "1–5项",
+      "6项及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X044"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X045",
+    "name": "扬声器数量",
+    "values": [
+      "0–3个",
+      "4–7个",
+      "8–15个",
+      "16个及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "X045"
+    ],
+    "advisory": [],
+    "missing": 796
+  },
+  {
+    "id": "X046",
+    "name": "车载Wi-Fi热点",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X046"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X047",
+    "name": "语音免唤醒",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X047"
+    ],
+    "advisory": [],
+    "missing": 38
+  },
+  {
+    "id": "X048",
+    "name": "全车USB接口数",
+    "values": [
+      "0–1个",
+      "2–3个",
+      "4–5个",
+      "6个及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "X048"
+    ],
+    "advisory": [],
+    "missing": 7
+  },
+  {
+    "id": "X049",
+    "name": "车机应用商店",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X049"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X050",
+    "name": "内后视镜防眩目档",
+    "values": [
+      "无防眩目",
+      "手动防眩目",
+      "自动防眩目"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X050"
+    ],
+    "advisory": [],
+    "missing": 21
+  },
+  {
+    "id": "X051",
+    "name": "语音分区识别",
+    "values": [
+      "无",
+      "单区",
+      "双区",
+      "四区及以上"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "X051"
+    ],
+    "advisory": [],
+    "missing": 640
+  },
+  {
+    "id": "X052",
+    "name": "USB Type-C接口",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X052"
+    ],
+    "advisory": [],
+    "missing": 91
+  },
+  {
+    "id": "X053",
+    "name": "中控主屏尺寸",
+    "values": [
+      "无中控主屏",
+      "12英寸以下",
+      "12至不足14.6英寸",
+      "14.6至不足15.6英寸",
+      "15.6英寸及以上"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4
+      ],
+      []
+    ],
+    "refs": [
+      "X053"
+    ],
+    "advisory": [],
+    "missing": 123
+  },
+  {
+    "id": "X054",
+    "name": "12 V电源接口",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X054"
+    ],
+    "advisory": [],
+    "missing": 118
+  },
+  {
+    "id": "X055",
+    "name": "原车导航档次",
+    "values": [
+      "无",
+      "导航无路况",
+      "导航含路况"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X055"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X056",
+    "name": "面部识别",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X056"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X057",
+    "name": "OTA升级",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X057"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X058",
+    "name": "手机映射_原厂方案",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X058"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X059",
+    "name": "HUD档次",
+    "values": [
+      "无",
+      "HUD",
+      "AR-HUD或全景HUD"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X059"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X060",
+    "name": "远程启动",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X060"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X061",
+    "name": "液晶仪表样式",
+    "values": [
+      "组合式液晶仪表",
+      "全液晶仪表",
+      "不适用（无该功能）"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [],
+      []
+    ],
+    "refs": [
+      "X061"
+    ],
+    "advisory": [],
+    "missing": 136
+  },
+  {
+    "id": "X062",
+    "name": "手机无线充电功率档",
+    "values": [
+      "低于50W",
+      "50W及以上",
+      "不适用（无该功能）"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      [],
+      []
+    ],
+    "refs": [
+      "X062"
+    ],
+    "advisory": [],
+    "missing": 1127
+  },
+  {
+    "id": "X063",
+    "name": "车载移动网络代际",
+    "values": [
+      "无",
+      "4G",
+      "5G"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X063"
+    ],
+    "advisory": [],
+    "missing": 1388
+  },
+  {
+    "id": "X064",
+    "name": "手机映射_HiCar",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X064"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X065",
+    "name": "液晶仪表尺寸",
+    "values": [
+      "无液晶仪表",
+      "8英寸以下",
+      "8至不足12.3英寸",
+      "12.3英寸及以上"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3
+      ],
+      []
+    ],
+    "refs": [
+      "X065"
+    ],
+    "advisory": [],
+    "missing": 378
+  },
+  {
+    "id": "X066",
+    "name": "手机映射_CarPlay",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X066"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X067",
+    "name": "NFC或RFID钥匙",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X067"
+    ],
+    "advisory": [],
+    "missing": 2
+  },
+  {
+    "id": "X068",
+    "name": "车联网配备",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X068"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X069",
+    "name": "品牌音响配备",
+    "values": [
+      "无品牌标注",
+      "有品牌音响"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G18"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X069"
+    ],
+    "advisory": [],
+    "missing": 65
+  },
+  {
+    "id": "X070",
+    "name": "车载KTV",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X070"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X071",
+    "name": "手机映射_Carlink",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X071"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X072",
+    "name": "液晶仪表",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X072"
+    ],
+    "advisory": [],
+    "missing": 20
+  },
+  {
+    "id": "X073",
+    "name": "手机映射_CarLife",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X073"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X074",
+    "name": "头枕或肩部扬声器",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X074"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X075",
+    "name": "屏幕数",
+    "values": [
+      "0–1块",
+      "2块",
+      "3块及以上"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X075"
+    ],
+    "advisory": [],
+    "missing": 426
+  },
+  {
+    "id": "X076",
+    "name": "后排多媒体控制",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X076"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X077",
+    "name": "原厂ETC供给档",
+    "values": [
+      "无",
+      "标配"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X077"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X078",
+    "name": "行车信息显示色彩",
+    "values": [
+      "无显示屏",
+      "单色",
+      "彩色"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G07",
+      "G10",
+      "G15"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X078"
+    ],
+    "advisory": [],
+    "missing": 113
+  },
+  {
+    "id": "X079",
+    "name": "UWB数字钥匙",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X079"
+    ],
+    "advisory": [],
+    "missing": 2
+  },
+  {
+    "id": "X080",
+    "name": "手势控制",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X080"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X081",
+    "name": "流媒体内后视镜",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X081"
+    ],
+    "advisory": [],
+    "missing": 21
+  },
+  {
+    "id": "X082",
+    "name": "AR实景导航",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X082"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X083",
+    "name": "后排中央控制系统",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15",
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X083"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X084",
+    "name": "SD卡接口",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X084"
+    ],
+    "advisory": [],
+    "missing": 91
+  },
+  {
+    "id": "X085",
+    "name": "中控屏分屏显示",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G15"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X085"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X086",
+    "name": "遥控移动车辆",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X086"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X087",
+    "name": "自动变道辅助",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X087"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X088",
+    "name": "巡航系统_定速能力",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G10",
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X088"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X089",
+    "name": "匝道自动驶出入",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X089"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X090",
+    "name": "信号灯识别",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X090"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X091",
+    "name": "方向盘离手检测",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X091"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X092",
+    "name": "窄路辅助",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X092"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X093",
+    "name": "记忆泊车",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X093"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X094",
+    "name": "循迹倒车",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X094"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X096",
+    "name": "起步提醒",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X096"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X097",
+    "name": "辅助驾驶状态灯",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X097"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X098",
+    "name": "车辆召唤功能",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X098"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X099",
+    "name": "高精定位",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X099"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X100",
+    "name": "后排独立空调",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X100"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X101",
+    "name": "车内香氛装置",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X101"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X102",
+    "name": "AQS空气质量管理系统",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X102"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X103",
+    "name": "中央安全气囊",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X103"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X104",
+    "name": "补胎工具",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G20",
+      "G21"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X104"
+    ],
+    "advisory": [],
+    "missing": 648
+  },
+  {
+    "id": "X105",
+    "name": "车内生命体征检测",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "B",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X105"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X106",
+    "name": "侧车门电动吸合",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X106"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X107",
+    "name": "实体备胎",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G20",
+      "G21"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X107"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X108",
+    "name": "前排双正面气囊",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "D",
+    "aspects": [
+      "G20"
+    ],
+    "allowed": [
+      [],
+      []
+    ],
+    "refs": [
+      "X108"
+    ],
+    "advisory": [],
+    "missing": 2
+  },
+  {
+    "id": "X109",
+    "name": "电动后尾门（含感应、记忆）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G09",
+      "G01"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X109"
+    ],
+    "advisory": [],
+    "missing": 38
+  },
+  {
+    "id": "X110",
+    "name": "外后视镜电动折叠（含锁车自动折叠）",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G01",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X110"
+    ],
+    "advisory": [],
+    "missing": 12
+  },
+  {
+    "id": "X111",
+    "name": "外后视镜记忆与倒车下翻",
+    "values": [
+      "0项",
+      "1项",
+      "2项"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G16"
+    ],
+    "allowed": [
+      [
+        1,
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ],
+    "refs": [
+      "X111"
+    ],
+    "advisory": [],
+    "missing": 12
+  },
+  {
+    "id": "X112",
+    "name": "主动式DMS疲劳检测",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "year",
+    "grade": "C",
+    "aspects": [
+      "G16",
+      "G20"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X112"
+    ],
+    "advisory": [],
+    "missing": 0
+  },
+  {
+    "id": "X113",
+    "name": "防紫外线/隔热玻璃",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G17"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X113"
+    ],
+    "advisory": [
+      "天窗与天幕类型"
+    ],
+    "missing": 0
+  },
+  {
+    "id": "X114",
+    "name": "第二排腰部支撑",
+    "values": [
+      "无",
+      "有"
+    ],
+    "visual": false,
+    "scope": "version",
+    "grade": "A",
+    "aspects": [
+      "G08"
+    ],
+    "allowed": [
+      [
+        1
+      ],
+      []
+    ],
+    "refs": [
+      "X114"
+    ],
+    "advisory": [],
+    "missing": 0
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "version": "2.0",
+  "date": "2026-12-12",
+  "seed": 20261212,
+  "forest": {
+    "trees": 32,
+    "depth": 8,
+    "features": 24,
+    "leaf": 10,
+    "shrink": 20,
+    "mode": 2,
+    "weights": [
+      100,
+      60,
+      30,
+      40,
+      0,
+      40,
+      60
+    ]
+  },
+  "price_band": 0.2,
+  "min_peers": 30,
+  "min_series": 5,
+  "beam_width": 30,
+  "default_gain_cap": 0.2,
+  "bootstrap": 200,
+  "model": "models/release.npz",
+  "source_of_parameters": "models/selection.json",
+  "note": "Read-only release record"
+}
